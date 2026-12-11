@@ -1117,8 +1117,8 @@
       "title": "OZA SODA炭酸水500ml 24本の仕様と特徴を確認する",
       "status": "published",
       "created_at": "2026-09-23T17:07:37+09:00",
-      "updated_at": "2026-11-30T10:51:07+09:00",
-      "last_checked_at": "2026-11-15T10:02:08+09:00",
+      "updated_at": "2026-12-11T10:01:02+09:00",
+      "last_checked_at": "2026-12-11T10:01:02+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
@@ -1662,16 +1662,16 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-26T10:13:54+09:00",
-      "updated_at": "2026-11-26T10:13:54+09:00",
+      "updated_at": "2026-12-11T10:36:27+09:00",
       "last_checked_at": "2026-11-26T10:13:54+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/sawaicoffee-tea-10002883/",
         "../../../products/food/drip-pod-10000603/",
         "../../../products/food/dripcoffee-10000044/",
-        "../../../products/food/kkonlinestore-10000001/",
-        "../../../products/kitchen/kitchenavi-10000408/"
+        "../../../products/food/kkonlinestore-10000001/"
       ],
       "review_changes": 3
     },
@@ -2536,7 +2536,7 @@
       "title": "ケラスターゼ ユイル クロノロジストのヘアオイル仕様",
       "status": "published",
       "created_at": "2026-09-23T16:49:51+09:00",
-      "updated_at": "2026-12-10T10:01:46+09:00",
+      "updated_at": "2026-12-11T10:36:49+09:00",
       "last_checked_at": "2026-12-10T10:01:46+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -2545,7 +2545,7 @@
         "../../../products/haircare/kerastase-varie-10000003/",
         "../../../products/haircare/suisosum-shop-10000247/",
         "../../../products/haircare/tsurunishi-10001040/",
-        "../../../products/haircare/ibiki-kenkyujyo-10000575/"
+        "../../../products/haircare/tsurunishi-10001031/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -3357,9 +3357,9 @@
       ],
       "image_count": 2,
       "title": "ウェットティッシュ 水99.9％ 手口ふき 80枚×15個の仕様",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-09-23T17:08:56+09:00",
-      "updated_at": "2026-11-18T11:18:04+09:00",
+      "updated_at": "2026-12-11T10:01:05+09:00",
       "last_checked_at": "2026-11-15T10:02:10+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -3371,8 +3371,9 @@
         "../../../products/baby/netbaby-10028506/"
       ],
       "review_changes": 3,
-      "missing_count": 1,
-      "unavailable_count": 0
+      "missing_count": 2,
+      "unavailable_count": 0,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "tu-hacci:10004249": {
       "item_code": "tu-hacci:10004249",
@@ -3426,8 +3427,8 @@
       "title": "tu-hacciのラクシアは自分に合う？仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-09-23T17:10:13+09:00",
-      "updated_at": "2026-12-01T10:33:01+09:00",
-      "last_checked_at": "2026-11-15T10:02:12+09:00",
+      "updated_at": "2026-12-11T10:01:05+09:00",
+      "last_checked_at": "2026-12-11T10:01:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
@@ -3504,8 +3505,8 @@
       "title": "ベビーゲート 階段上 突っ張り ワイドの特徴と選び方",
       "status": "published",
       "created_at": "2026-09-23T17:11:57+09:00",
-      "updated_at": "2026-11-15T10:02:14+09:00",
-      "last_checked_at": "2026-11-15T10:02:14+09:00",
+      "updated_at": "2026-12-11T10:01:08+09:00",
+      "last_checked_at": "2026-12-11T10:01:08+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
@@ -3636,8 +3637,8 @@
       "title": "アテニア スキンクリア クレンズ オイルの仕様と特徴",
       "status": "published",
       "created_at": "2026-09-23T17:14:34+09:00",
-      "updated_at": "2026-11-15T10:02:16+09:00",
-      "last_checked_at": "2026-11-15T10:02:16+09:00",
+      "updated_at": "2026-12-11T10:01:09+09:00",
+      "last_checked_at": "2026-12-11T10:01:09+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -3703,8 +3704,8 @@
       "title": "天然高級魚 銀だら入り西京漬・粕漬セットの特徴と内容",
       "status": "published",
       "created_at": "2026-09-23T17:16:17+09:00",
-      "updated_at": "2026-11-30T10:59:20+09:00",
-      "last_checked_at": "2026-11-15T10:02:17+09:00",
+      "updated_at": "2026-12-11T10:01:10+09:00",
+      "last_checked_at": "2026-12-11T10:01:10+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 4,
@@ -3768,8 +3769,8 @@
       "title": "彩水-あやみず- 500ml 48本 ラベルレス軟水の仕様と特徴",
       "status": "published",
       "created_at": "2026-09-23T17:17:36+09:00",
-      "updated_at": "2026-11-30T10:50:41+09:00",
-      "last_checked_at": "2026-11-15T10:02:19+09:00",
+      "updated_at": "2026-12-11T10:01:12+09:00",
+      "last_checked_at": "2026-12-11T10:01:12+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -3835,8 +3836,8 @@
       "title": "可変式ダンベルは自宅の筋トレにどう？Motionsの特徴を整理",
       "status": "published",
       "created_at": "2026-09-23T17:19:19+09:00",
-      "updated_at": "2026-11-25T11:01:59+09:00",
-      "last_checked_at": "2026-11-15T10:02:21+09:00",
+      "updated_at": "2026-12-11T10:01:14+09:00",
+      "last_checked_at": "2026-12-11T10:01:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -3901,8 +3902,8 @@
       "title": "プレミアム スプリングマットレスの仕様と選び方を整理",
       "status": "published",
       "created_at": "2026-09-23T17:20:38+09:00",
-      "updated_at": "2026-11-16T10:00:05+09:00",
-      "last_checked_at": "2026-11-16T10:00:05+09:00",
+      "updated_at": "2026-12-11T10:01:39+09:00",
+      "last_checked_at": "2026-12-11T10:01:39+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 4,
@@ -3969,8 +3970,8 @@
       "title": "6重ガーゼバスタオルの仕様と選び方を整理",
       "status": "published",
       "created_at": "2026-09-23T17:21:55+09:00",
-      "updated_at": "2026-11-16T10:00:07+09:00",
-      "last_checked_at": "2026-11-16T10:00:07+09:00",
+      "updated_at": "2026-12-11T10:01:41+09:00",
+      "last_checked_at": "2026-12-11T10:01:41+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -4047,8 +4048,8 @@
       "title": "中が透けない壁付きチェストの特徴とサイズ選び",
       "status": "published",
       "created_at": "2026-09-23T17:25:49+09:00",
-      "updated_at": "2026-11-30T10:50:14+09:00",
-      "last_checked_at": "2026-11-16T10:00:10+09:00",
+      "updated_at": "2026-12-11T10:01:44+09:00",
+      "last_checked_at": "2026-12-11T10:01:44+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -4115,8 +4116,8 @@
       "title": "7waysベビーサークル固定パーツ置くだけベビーゲートの特徴と仕様",
       "status": "published",
       "created_at": "2026-09-23T17:27:07+09:00",
-      "updated_at": "2026-11-16T10:00:13+09:00",
-      "last_checked_at": "2026-11-16T10:00:13+09:00",
+      "updated_at": "2026-12-11T10:01:46+09:00",
+      "last_checked_at": "2026-12-11T10:01:46+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
@@ -9282,16 +9283,16 @@
       "title": "あんしんGenki！パンツの特徴とサイズ選びを解説",
       "status": "published",
       "created_at": "2026-09-24T10:27:24+09:00",
-      "updated_at": "2026-11-29T11:04:35+09:00",
+      "updated_at": "2026-12-11T10:36:48+09:00",
       "last_checked_at": "2026-11-19T10:00:17+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/baby/auc-risecreation-10005198/",
-        "../../../products/baby/lecdirect-10001752/",
         "../../../products/baby/oiwaizen-10000006/",
-        "../../../products/baby/netbaby-10019348/"
+        "../../../products/baby/netbaby-10019348/",
+        "../../../products/baby/marine-blue-10000806/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -10954,16 +10955,16 @@
       "title": "シルク100% COCOSILK ナイトキャップ ロングの仕様と特徴",
       "status": "published",
       "created_at": "2026-09-25T10:24:52+09:00",
-      "updated_at": "2026-12-08T11:05:57+09:00",
+      "updated_at": "2026-12-11T10:36:48+09:00",
       "last_checked_at": "2026-11-26T10:01:42+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/living/841t-10000361/",
         "../../../products/health/be-style-10000063/",
         "../../../products/haircare/shizenshop-10000260/",
-        "../../../products/haircare/mtgec-beauty-10002009/",
-        "../../../products/haircare/mtgec-beauty-10002091/"
+        "../../../products/haircare/mtgec-beauty-10002009/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -11697,7 +11698,7 @@
       "title": "シュウウエムラのクレンジングオイルキットを選ぶ前に知りたいポイント",
       "status": "published",
       "created_at": "2026-09-25T10:41:19+09:00",
-      "updated_at": "2026-11-29T10:57:52+09:00",
+      "updated_at": "2026-12-11T10:36:48+09:00",
       "last_checked_at": "2026-11-26T10:01:54+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -11705,8 +11706,8 @@
       "related": [
         "../../../products/beauty/brandshiseido-10000016/",
         "../../../products/beauty/brandshiseido-10000001/",
-        "../../../products/beauty/esteelauder-10001270/",
-        "../../../products/beauty/brandshiseido-10000172/"
+        "../../../products/beauty/brandshiseido-10000172/",
+        "../../../products/beauty/and-a-me-10000023/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -13159,7 +13160,7 @@
       "title": "オルナオーガニック ヘアウォーターの成分と特徴まとめ",
       "status": "published",
       "created_at": "2026-09-26T10:28:48+09:00",
-      "updated_at": "2026-12-04T10:01:14+09:00",
+      "updated_at": "2026-12-11T10:36:47+09:00",
       "last_checked_at": "2026-12-04T10:01:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -13167,8 +13168,8 @@
       "related": [
         "../../../products/haircare/suisosum-shop-10000247/",
         "../../../products/haircare/tsurunishi-10001040/",
-        "../../../products/haircare/tsurunishi-10001212/",
-        "../../../products/haircare/tsurunishi-10000283/"
+        "../../../products/haircare/tsurunishi-10001031/",
+        "../../../products/haircare/tsurunishi-10001212/"
       ],
       "review_changes": 1,
       "missing_count": 1,
@@ -16424,8 +16425,8 @@
       "title": "美味いもの市 ねこぶだし 450mlの特徴と使い方を整理",
       "status": "published",
       "created_at": "2026-09-28T10:07:27+09:00",
-      "updated_at": "2026-11-16T10:00:15+09:00",
-      "last_checked_at": "2026-11-16T10:00:15+09:00",
+      "updated_at": "2026-12-11T10:01:48+09:00",
+      "last_checked_at": "2026-12-11T10:01:48+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
@@ -16489,9 +16490,9 @@
       ],
       "image_count": 2,
       "title": "長野・山梨産のシャインマスカットを自宅や贈り物に",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-09-28T10:09:33+09:00",
-      "updated_at": "2026-12-01T10:32:59+09:00",
+      "updated_at": "2026-12-11T10:01:50+09:00",
       "last_checked_at": "2026-11-16T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -16503,9 +16504,10 @@
         "../../../products/food/rl-waffle-10000033/"
       ],
       "review_changes": 3,
-      "missing_count": 1,
+      "missing_count": 2,
       "unavailable_count": 0,
-      "name_polished": "skip:2026-11-28"
+      "name_polished": "skip:2026-11-28",
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "scope:10093822": {
       "item_code": "scope:10093822",
@@ -16560,16 +16562,16 @@
       "title": "スコープのアズ茶碗は北欧食器に合う？特徴とサイズ選び",
       "status": "published",
       "created_at": "2026-09-28T10:11:16+09:00",
-      "updated_at": "2026-11-16T10:00:18+09:00",
-      "last_checked_at": "2026-11-16T10:00:18+09:00",
+      "updated_at": "2026-12-11T10:36:47+09:00",
+      "last_checked_at": "2026-12-11T10:01:50+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/kitchen/scope-10095803/",
         "../../../products/kitchen/scope-10052258/",
         "../../../products/kitchen/scope-10108500/",
-        "../../../products/kitchen/scope-10032441/",
-        "../../../products/kitchen/scope-10095805/"
+        "../../../products/kitchen/scope-10032441/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -17246,7 +17248,7 @@
       "title": "エルゴベビー オムニクラシック メッシュの仕様と対象月齢",
       "status": "published",
       "created_at": "2026-09-28T10:27:35+09:00",
-      "updated_at": "2026-11-17T10:00:32+09:00",
+      "updated_at": "2026-12-11T10:36:47+09:00",
       "last_checked_at": "2026-11-17T10:00:32+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -17254,8 +17256,8 @@
       "related": [
         "../../../products/baby/realize-store2020-10000009/",
         "../../../products/baby/luckybabygoods-10000606/",
-        "../../../products/baby/natural-living-10025031/",
-        "../../../products/baby/auc-risecreation-10005177/"
+        "../../../products/baby/hugoo-hipseat-10000009/",
+        "../../../products/baby/natural-living-10025031/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -17579,16 +17581,16 @@
       "title": "コスメデコルテ フェイスパウダーのカラーや質感の違いを整理",
       "status": "published",
       "created_at": "2026-09-28T10:34:06+09:00",
-      "updated_at": "2026-11-17T10:01:49+09:00",
+      "updated_at": "2026-12-11T10:36:47+09:00",
       "last_checked_at": "2026-11-17T10:01:49+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/attenir-10000252/",
         "../../../products/beauty/attenir-10000250/",
-        "../../../products/beauty/fancl-shop-10009421/"
+        "../../../products/beauty/fancl-shop-10009421/",
+        "../../../products/beauty/p-antiaging-10000046/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -20127,16 +20129,16 @@
       "title": "電動鼻水吸引器 メルシーポット S-505の仕様と特徴の整理",
       "status": "published",
       "created_at": "2026-09-29T10:42:59+09:00",
-      "updated_at": "2026-11-21T10:00:18+09:00",
+      "updated_at": "2026-12-11T10:36:46+09:00",
       "last_checked_at": "2026-11-21T10:00:18+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/baby/auc-risecreation-10005198/",
-        "../../../products/baby/lecdirect-10001752/",
         "../../../products/baby/oiwaizen-10000006/",
-        "../../../products/baby/marine-blue-10000806/"
+        "../../../products/baby/marine-blue-10000806/",
+        "../../../products/baby/marine-blue-10000915/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -20195,16 +20197,16 @@
       "title": "資生堂のエッセンス スキンセッティング パウダーの仕様と特徴",
       "status": "published",
       "created_at": "2026-09-29T10:44:17+09:00",
-      "updated_at": "2026-11-21T10:00:20+09:00",
+      "updated_at": "2026-12-11T10:36:46+09:00",
       "last_checked_at": "2026-11-21T10:00:20+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/brandshiseido-10000016/",
         "../../../products/beauty/brandshiseido-10000172/",
-        "../../../products/beauty/brandshiseido-10000001/"
+        "../../../products/beauty/brandshiseido-10000001/",
+        "../../../products/beauty/yayoi-cosme-10007685/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -21410,7 +21412,7 @@
       "title": "洗えるマイクロファイバーラグマットの仕様と特徴の整理",
       "status": "published",
       "created_at": "2026-09-30T10:23:37+09:00",
-      "updated_at": "2026-11-24T10:52:27+09:00",
+      "updated_at": "2026-12-11T10:36:46+09:00",
       "last_checked_at": "2026-11-24T10:01:42+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -21419,7 +21421,7 @@
         "../../../products/interior/tansu-10044019/",
         "../../../products/interior/tansu-10049866/",
         "../../../products/interior/t-interior-10000338/",
-        "../../../products/interior/tansu-10057010/"
+        "../../../products/interior/neore-10036599/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -22918,13 +22920,13 @@
     "t-interior:10000113": {
       "item_code": "t-interior:10000113",
       "item_name": "【ZIP!キテルネで紹介されました！】 毛布 NERUS 【正規品】 ふわとろ毛布 もこもこ毛布 ブランケット モコモコ とろとろ ふわふわ 毛布 シングル セミダブル ダブル ハーフ ふわもこ ポコポコ ひざ掛け 厚手 秋冬 Branchpoint",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bd4ch7c2.g00u9h5o.bd4ci8ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fhtc18%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "category": "other",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bd4ch7c2.g00u9h5o.bd4ci8ae/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fhtc18%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2Fi%2F10000113%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "interior",
       "status": "excluded",
       "reason": "LPに使える画像がない",
-      "primary_score": 66.5,
-      "created_at": "2026-10-01T10:14:25+09:00",
-      "updated_at": "2026-10-01T10:14:25+09:00"
+      "primary_score": 66.8,
+      "created_at": "2026-12-11T10:29:19+09:00",
+      "updated_at": "2026-12-11T10:29:19+09:00"
     },
     "kurashi-zakka:10002471": {
       "item_code": "kurashi-zakka:10002471",
@@ -23729,7 +23731,7 @@
       "title": "ベニワレン風ラグ・カーペットは自宅で洗える？特徴を整理",
       "status": "published",
       "created_at": "2026-10-01T10:49:47+09:00",
-      "updated_at": "2026-11-28T10:01:30+09:00",
+      "updated_at": "2026-12-11T10:36:46+09:00",
       "last_checked_at": "2026-11-28T10:01:30+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -23738,7 +23740,7 @@
         "../../../products/interior/t-interior-10000338/",
         "../../../products/interior/rugly-10004030/",
         "../../../products/interior/tansu-10044019/",
-        "../../../products/interior/homfine-10000118/"
+        "../../../products/interior/neore-10036599/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -25282,7 +25284,7 @@
       "title": "スコープのキッチンツールキャニスターの特徴と選び方",
       "status": "published",
       "created_at": "2026-10-03T06:03:58+09:00",
-      "updated_at": "2026-11-30T10:02:10+09:00",
+      "updated_at": "2026-12-11T10:36:45+09:00",
       "last_checked_at": "2026-11-30T10:02:10+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -25291,7 +25293,7 @@
         "../../../products/kitchen/yamayuu-10019814/",
         "../../../products/kitchen/scope-10095805/",
         "../../../products/kitchen/scope-10093822/",
-        "../../../products/kitchen/scope-10108232/"
+        "../../../products/kitchen/scope-10095803/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -29190,16 +29192,16 @@
       "title": "D-クリア ファンデーション レフィル",
       "status": "published",
       "created_at": "2026-10-05T10:14:30+09:00",
-      "updated_at": "2026-12-09T10:01:46+09:00",
+      "updated_at": "2026-12-11T10:36:45+09:00",
       "last_checked_at": "2026-12-09T10:01:46+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/yayoi-cosme-10007685/",
         "../../../products/beauty/brandshiseido-10000172/",
-        "../../../products/beauty/and-a-me-10000023/"
+        "../../../products/beauty/and-a-me-10000023/",
+        "../../../products/beauty/dalba-10000072/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -30328,7 +30330,7 @@
       "title": "リンナイの白くてシンプルなガスコンロ「HOWARO」の特徴と選び方",
       "status": "published",
       "created_at": "2026-10-05T10:38:45+09:00",
-      "updated_at": "2026-12-10T10:41:56+09:00",
+      "updated_at": "2026-12-11T10:36:44+09:00",
       "last_checked_at": "2026-12-10T10:01:35+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -30337,7 +30339,7 @@
         "../../../products/kitchen/starfilter-10000112/",
         "../../../products/kitchen/scope-10032441/",
         "../../../products/kitchen/scope-10052258/",
-        "../../../products/interior/mercadomercado-10000025/"
+        "../../../products/kitchen/scope-10095803/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -30790,8 +30792,8 @@
       "title": "デュングレのプレイマットは赤ちゃんに合う？特徴と選び方",
       "status": "published",
       "created_at": "2026-10-06T10:07:02+09:00",
-      "updated_at": "2026-11-26T10:43:41+09:00",
-      "last_checked_at": "2026-11-16T10:00:21+09:00",
+      "updated_at": "2026-12-11T10:01:54+09:00",
+      "last_checked_at": "2026-12-11T10:01:54+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -30859,8 +30861,8 @@
       "title": "VAKUEN電動真空保存容器の仕組みと基本情報",
       "status": "published",
       "created_at": "2026-10-06T10:09:18+09:00",
-      "updated_at": "2026-11-26T10:43:13+09:00",
-      "last_checked_at": "2026-11-16T10:00:24+09:00",
+      "updated_at": "2026-12-11T10:01:56+09:00",
+      "last_checked_at": "2026-12-11T10:01:56+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -30927,16 +30929,16 @@
       "title": "冷蔵庫マットの選び方。床のキズや凹みを防ぐポリカーボネート製下敷き",
       "status": "published",
       "created_at": "2026-10-06T10:10:36+09:00",
-      "updated_at": "2026-11-26T10:42:48+09:00",
-      "last_checked_at": "2026-11-16T10:00:27+09:00",
+      "updated_at": "2026-12-11T10:36:44+09:00",
+      "last_checked_at": "2026-12-11T10:01:59+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
       "related": [
         "../../../products/living/treesoyc-10000002/",
         "../../../products/living/next-online-10000197/",
-        "../../../products/interior/apoloce-10000016/",
-        "../../../products/interior/tansu-10044019/"
+        "../../../products/interior/neore-10036599/",
+        "../../../products/interior/apoloce-10000016/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -30995,8 +30997,8 @@
       "title": "新生児に使えるガーゼのおくるみは？特徴を整理",
       "status": "published",
       "created_at": "2026-10-06T10:11:55+09:00",
-      "updated_at": "2026-11-26T10:42:18+09:00",
-      "last_checked_at": "2026-11-16T10:00:28+09:00",
+      "updated_at": "2026-12-11T10:02:01+09:00",
+      "last_checked_at": "2026-12-11T10:02:01+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -31060,8 +31062,8 @@
       "title": "静岡県加工の天然まぐろ冷凍ねぎとろ200gの特徴を解説",
       "status": "published",
       "created_at": "2026-10-06T10:13:25+09:00",
-      "updated_at": "2026-11-16T10:00:30+09:00",
-      "last_checked_at": "2026-11-16T10:00:30+09:00",
+      "updated_at": "2026-12-11T10:02:02+09:00",
+      "last_checked_at": "2026-12-11T10:02:02+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -31127,8 +31129,8 @@
       "title": "タマチャンショップ 国産三十雑穀の特徴と選び方",
       "status": "published",
       "created_at": "2026-10-06T10:14:43+09:00",
-      "updated_at": "2026-11-30T10:59:16+09:00",
-      "last_checked_at": "2026-11-16T10:00:31+09:00",
+      "updated_at": "2026-12-11T10:02:03+09:00",
+      "last_checked_at": "2026-12-11T10:02:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
@@ -31203,8 +31205,8 @@
       "title": "SDカードリーダーの使い方とiPhone・Androidでの対応状況",
       "status": "published",
       "created_at": "2026-10-06T10:16:41+09:00",
-      "updated_at": "2026-11-26T10:41:53+09:00",
-      "last_checked_at": "2026-11-16T10:00:34+09:00",
+      "updated_at": "2026-12-11T10:02:06+09:00",
+      "last_checked_at": "2026-12-11T10:02:06+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
@@ -31270,8 +31272,8 @@
       "title": "国産豚肉と淡路島産玉ねぎを使った豚まん10個入りの特徴",
       "status": "published",
       "created_at": "2026-10-06T10:18:11+09:00",
-      "updated_at": "2026-11-16T10:00:35+09:00",
-      "last_checked_at": "2026-11-16T10:00:35+09:00",
+      "updated_at": "2026-12-11T10:02:07+09:00",
+      "last_checked_at": "2026-12-11T10:02:07+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
@@ -31337,8 +31339,8 @@
       "title": "おむつストッカー おしゃれなヌビ生地の収納ケース",
       "status": "published",
       "created_at": "2026-10-06T10:19:43+09:00",
-      "updated_at": "2026-11-26T10:41:32+09:00",
-      "last_checked_at": "2026-11-16T10:00:37+09:00",
+      "updated_at": "2026-12-11T10:02:09+09:00",
+      "last_checked_at": "2026-12-11T10:02:09+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -31404,8 +31406,8 @@
       "title": "滑らないスリムハンガーの特徴と型崩れ防止の選び方",
       "status": "published",
       "created_at": "2026-10-06T10:20:49+09:00",
-      "updated_at": "2026-11-16T10:00:39+09:00",
-      "last_checked_at": "2026-11-16T10:00:39+09:00",
+      "updated_at": "2026-12-11T10:02:11+09:00",
+      "last_checked_at": "2026-12-11T10:02:11+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -31803,7 +31805,7 @@
       "title": "2wayヒップシート ショルダーバッグ抱っこバッグの特徴と仕組み",
       "status": "published",
       "created_at": "2026-10-06T10:28:45+09:00",
-      "updated_at": "2026-11-16T10:01:54+09:00",
+      "updated_at": "2026-12-11T10:36:44+09:00",
       "last_checked_at": "2026-11-16T10:01:54+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -31811,8 +31813,8 @@
       "related": [
         "../../../products/baby/realize-store2020-10000009/",
         "../../../products/baby/auc-babyjacksons-10002786/",
-        "../../../products/baby/luckybabygoods-10000606/",
-        "../../../products/baby/auc-risecreation-10005198/"
+        "../../../products/baby/hugoo-hipseat-10000009/",
+        "../../../products/baby/luckybabygoods-10000606/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -32499,10 +32501,10 @@
       "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ub5ho.bd4chdbb.g00ub5ho.bd4cid1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbyurjapan%2Fa100120-1%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "other",
       "status": "excluded",
-      "reason": "品質チェック不合格: meta descriptionの文字数が不適切(44字)",
-      "primary_score": 60.8,
-      "created_at": "2026-10-06T10:44:22+09:00",
-      "updated_at": "2026-10-06T10:44:22+09:00"
+      "reason": "最終スコア不足 83.9",
+      "primary_score": 60.9,
+      "created_at": "2026-12-11T10:20:45+09:00",
+      "updated_at": "2026-12-11T10:20:45+09:00"
     },
     "hello-brillo:10000202": {
       "item_code": "hello-brillo:10000202",
@@ -36839,16 +36841,16 @@
       "title": "リファ ストレートアイロン プロの特徴とヘアケア仕様を解説",
       "status": "published",
       "created_at": "2026-10-08T10:53:17+09:00",
-      "updated_at": "2026-12-08T11:05:52+09:00",
+      "updated_at": "2026-12-11T10:36:43+09:00",
       "last_checked_at": "2026-11-20T10:01:48+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
         "../../../products/haircare/mtgec-beauty-10002009/",
+        "../../../products/haircare/mtgec-beauty-10002313/",
         "../../../products/haircare/mtgec-beauty-10002376/",
-        "../../../products/haircare/mtgec-beauty-10002453/",
-        "../../../products/haircare/mtgec-beauty-10002091/"
+        "../../../products/haircare/mtgec-beauty-10002453/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -39115,16 +39117,16 @@
       "title": "ゴールドブレンド2kgの味と特徴｜中深煎りの喫茶店風珈琲",
       "status": "published",
       "created_at": "2026-10-10T10:06:22+09:00",
-      "updated_at": "2026-11-25T10:46:23+09:00",
+      "updated_at": "2026-12-11T10:36:42+09:00",
       "last_checked_at": "2026-11-23T10:01:44+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/sawaicoffee-tea-10002883/",
         "../../../products/kitchen/kitchenavi-10000408/",
         "../../../products/kitchen/e-kitchen-10096368/",
-        "../../../products/kitchen/shimoyama-onlineshop-10001192/",
-        "../../../products/kitchen/kitchenavi-10000414/"
+        "../../../products/kitchen/shimoyama-onlineshop-10001192/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -39182,16 +39184,16 @@
       "title": "クリニークのイーブンベター選べるベースメイクセット内容と選び方",
       "status": "published",
       "created_at": "2026-10-10T10:07:26+09:00",
-      "updated_at": "2026-11-25T10:45:57+09:00",
+      "updated_at": "2026-12-11T10:36:42+09:00",
       "last_checked_at": "2026-11-23T10:01:46+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 2,
       "related": [
         "../../../products/beauty/clinique-10001322/",
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/d-ray-10000001/",
-        "../../../products/beauty/adpentel-10000082/"
+        "../../../products/beauty/adpentel-10000082/",
+        "../../../products/beauty/brandshiseido-10000001/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -42679,14 +42681,14 @@
       "title": "Lefina 豚毛×天然木高級パドルブラシの仕様と選び方",
       "status": "published",
       "created_at": "2026-10-11T10:43:37+09:00",
-      "updated_at": "2026-11-26T10:01:25+09:00",
+      "updated_at": "2026-12-11T10:36:42+09:00",
       "last_checked_at": "2026-11-26T10:01:25+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/haircare/suisosum-shop-10000247/",
-        "../../../products/haircare/moroccanoil-10000036/",
+        "../../../products/haircare/tsurunishi-10001031/",
         "../../../products/haircare/kerastase-varie-10000003/",
         "../../../products/haircare/kerastase-varie-10000005/"
       ],
@@ -44903,7 +44905,7 @@
       "title": "冷蔵庫マットの透明度や厚みは？床の傷・凹み対策を整理",
       "status": "published",
       "created_at": "2026-10-12T10:47:52+09:00",
-      "updated_at": "2026-11-28T10:01:16+09:00",
+      "updated_at": "2026-12-11T10:36:41+09:00",
       "last_checked_at": "2026-11-28T10:01:16+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -44912,7 +44914,7 @@
         "../../../products/living/e-kit-10042595/",
         "../../../products/living/next-online-10000197/",
         "../../../products/living/shelly-shop-10000975/",
-        "../../../products/interior/apoloce-10000016/"
+        "../../../products/interior/neore-10036599/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -50971,7 +50973,7 @@
       "title": "ロボロック Roborock ロボット掃除機 QrevoLの仕様と特徴",
       "status": "published",
       "created_at": "2026-10-15T10:43:17+09:00",
-      "updated_at": "2026-12-03T10:02:03+09:00",
+      "updated_at": "2026-12-11T10:36:40+09:00",
       "last_checked_at": "2026-12-03T10:02:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -50980,7 +50982,7 @@
         "../../../products/appliances/anker-10002285/",
         "../../../products/appliances/anker-10002525/",
         "../../../products/appliances/irobotstore-10000580/",
-        "../../../products/appliances/irobotstore-10000558/"
+        "../../../products/appliances/irobotstore-10000557/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -52440,16 +52442,16 @@
       "title": "マキアージュ ドラマティックパウダリーEX レフィル",
       "status": "published",
       "created_at": "2026-10-16T10:31:34+09:00",
-      "updated_at": "2026-12-05T10:01:32+09:00",
+      "updated_at": "2026-12-11T10:36:40+09:00",
       "last_checked_at": "2026-12-05T10:01:32+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/d-ray-10000007/",
         "../../../products/beauty/brandshiseido-10000172/",
-        "../../../products/beauty/brandshiseido-10000001/"
+        "../../../products/beauty/brandshiseido-10000001/",
+        "../../../products/beauty/and-a-me-10000023/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -53769,16 +53771,16 @@
       "title": "エスティローダー メークアップ コレクション 2026の中身と仕様を確認",
       "status": "published",
       "created_at": "2026-10-17T10:19:14+09:00",
-      "updated_at": "2026-12-07T10:01:13+09:00",
+      "updated_at": "2026-12-11T10:36:40+09:00",
       "last_checked_at": "2026-12-07T10:01:13+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/esteelauder-10001229/",
         "../../../products/beauty/attenir-10000446/",
-        "../../../products/beauty/brandshiseido-10000016/"
+        "../../../products/beauty/brandshiseido-10000016/",
+        "../../../products/beauty/esteelauder-10001265/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -57936,16 +57938,16 @@
       "title": "スカルプブラシ シャンプーブラシ ワールドプレミアムの特徴と仕様",
       "status": "published",
       "created_at": "2026-10-19T10:33:30+09:00",
-      "updated_at": "2026-12-10T10:00:14+09:00",
+      "updated_at": "2026-12-11T10:36:39+09:00",
       "last_checked_at": "2026-12-10T10:00:14+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
         "../../../products/haircare/suisosum-shop-10000247/",
+        "../../../products/haircare/tsurunishi-10001031/",
         "../../../products/haircare/kerastase-varie-10000003/",
-        "../../../products/haircare/kerastase-varie-10000005/",
-        "../../../products/haircare/moroccanoil-10000012/"
+        "../../../products/haircare/kerastase-varie-10000005/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -59086,16 +59088,16 @@
       "title": "SHISEIDOエッセンススキングロウファンデの特徴と色選び",
       "status": "published",
       "created_at": "2026-10-20T10:04:48+09:00",
-      "updated_at": "2026-12-10T10:02:09+09:00",
+      "updated_at": "2026-12-11T10:36:39+09:00",
       "last_checked_at": "2026-12-10T10:02:09+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/brandshiseido-10000001/",
         "../../../products/beauty/brandshiseido-10000172/",
-        "../../../products/beauty/yayoi-cosme-10007685/"
+        "../../../products/beauty/yayoi-cosme-10007685/",
+        "../../../products/beauty/fancl-shop-10009421/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -59422,8 +59424,8 @@
       "title": "資生堂エッセンススキングロウプライマーの特長と選び方",
       "status": "published",
       "created_at": "2026-10-20T10:19:21+09:00",
-      "updated_at": "2026-11-15T10:01:06+09:00",
-      "last_checked_at": "2026-11-15T10:01:06+09:00",
+      "updated_at": "2026-12-11T10:00:10+09:00",
+      "last_checked_at": "2026-12-11T10:00:10+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 4,
@@ -59488,8 +59490,8 @@
       "title": "特大ボイルタラバガニ脚の特徴と選び方ガイド",
       "status": "published",
       "created_at": "2026-10-20T10:20:35+09:00",
-      "updated_at": "2026-12-01T10:32:51+09:00",
-      "last_checked_at": "2026-11-15T10:01:09+09:00",
+      "updated_at": "2026-12-11T10:00:12+09:00",
+      "last_checked_at": "2026-12-11T10:00:12+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
@@ -59553,9 +59555,9 @@
       ],
       "image_count": 2,
       "title": "ダブル ウェア ファンデーション セットの内容と下地の使い方",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-20T10:21:49+09:00",
-      "updated_at": "2026-11-15T10:01:11+09:00",
+      "updated_at": "2026-12-11T10:00:14+09:00",
       "last_checked_at": "2026-11-15T10:01:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -59567,7 +59569,8 @@
         "../../../products/beauty/adpentel-10000082/"
       ],
       "review_changes": 3,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "enetroom:10181071": {
       "item_code": "enetroom:10181071",
@@ -59622,8 +59625,8 @@
       "title": "アイリスオーヤマのコードレスサイクロン式スティッククリーナー",
       "status": "published",
       "created_at": "2026-10-20T10:23:07+09:00",
-      "updated_at": "2026-11-21T10:43:54+09:00",
-      "last_checked_at": "2026-11-15T10:01:14+09:00",
+      "updated_at": "2026-12-11T10:00:14+09:00",
+      "last_checked_at": "2026-12-11T10:00:14+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
@@ -59690,8 +59693,8 @@
       "title": "Alsace クリスマスツリー 150cm ドイツトウヒの特徴と仕様",
       "status": "published",
       "created_at": "2026-10-20T10:24:27+09:00",
-      "updated_at": "2026-11-15T10:01:18+09:00",
-      "last_checked_at": "2026-11-15T10:01:18+09:00",
+      "updated_at": "2026-12-11T10:00:17+09:00",
+      "last_checked_at": "2026-12-11T10:00:17+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -59758,8 +59761,8 @@
       "title": "タビオ サッカーソックス 5本指の仕様と公式戦規定の注意点",
       "status": "published",
       "created_at": "2026-10-20T10:25:54+09:00",
-      "updated_at": "2026-11-21T10:43:28+09:00",
-      "last_checked_at": "2026-11-15T10:01:20+09:00",
+      "updated_at": "2026-12-11T10:00:20+09:00",
+      "last_checked_at": "2026-12-11T10:00:20+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 9,
@@ -59827,8 +59830,8 @@
       "title": "シームレスなPVCベビープレイマットの仕様と特徴",
       "status": "published",
       "created_at": "2026-10-20T10:27:42+09:00",
-      "updated_at": "2026-11-21T10:43:02+09:00",
-      "last_checked_at": "2026-11-15T10:01:25+09:00",
+      "updated_at": "2026-12-11T10:00:23+09:00",
+      "last_checked_at": "2026-12-11T10:00:23+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -59896,8 +59899,8 @@
       "title": "綿100%日本製タートルネックカットソーの仕様とサイズ感",
       "status": "published",
       "created_at": "2026-10-20T10:29:00+09:00",
-      "updated_at": "2026-11-21T10:42:36+09:00",
-      "last_checked_at": "2026-11-15T10:01:28+09:00",
+      "updated_at": "2026-12-11T10:00:26+09:00",
+      "last_checked_at": "2026-12-11T10:00:26+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -59963,8 +59966,8 @@
       "title": "クリスマスツリーのサイズやセット内容を解説",
       "status": "published",
       "created_at": "2026-10-20T10:31:11+09:00",
-      "updated_at": "2026-12-01T10:32:51+09:00",
-      "last_checked_at": "2026-11-15T10:01:31+09:00",
+      "updated_at": "2026-12-11T10:00:29+09:00",
+      "last_checked_at": "2026-12-11T10:00:29+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -60030,8 +60033,8 @@
       "title": "ゼンハイザー MOMENTUM True Wireless 3の機能と特徴",
       "status": "published",
       "created_at": "2026-10-20T10:32:28+09:00",
-      "updated_at": "2026-11-15T10:01:33+09:00",
-      "last_checked_at": "2026-11-15T10:01:33+09:00",
+      "updated_at": "2026-12-11T10:00:30+09:00",
+      "last_checked_at": "2026-12-11T10:00:30+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -60094,9 +60097,9 @@
       ],
       "image_count": 1,
       "title": "ブランドデー限定セットのヘアオイルで髪のケアを進める",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-20T10:33:48+09:00",
-      "updated_at": "2026-11-20T10:59:43+09:00",
+      "updated_at": "2026-12-11T10:00:32+09:00",
       "last_checked_at": "2026-11-15T10:01:34+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -60108,7 +60111,8 @@
         "../../../products/haircare/moroccanoil-10000064/"
       ],
       "review_changes": 3,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "rakuten24:11343419": {
       "item_code": "rakuten24:11343419",
@@ -60161,8 +60165,8 @@
       "title": "ワイドハイター PRO 粉末 つめかえ用 420g×5セット",
       "status": "published",
       "created_at": "2026-10-20T10:35:30+09:00",
-      "updated_at": "2026-12-07T10:54:12+09:00",
-      "last_checked_at": "2026-11-15T10:01:35+09:00",
+      "updated_at": "2026-12-11T10:00:32+09:00",
+      "last_checked_at": "2026-12-11T10:00:32+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -60226,9 +60230,9 @@
       ],
       "image_count": 2,
       "title": "ルンバ アイロボット ロボット掃除機の特徴と仕様",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-20T10:37:15+09:00",
-      "updated_at": "2026-11-15T10:01:37+09:00",
+      "updated_at": "2026-12-11T10:00:35+09:00",
       "last_checked_at": "2026-11-15T10:01:37+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -60240,7 +60244,8 @@
         "../../../products/appliances/anker-10002525/"
       ],
       "review_changes": 3,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "irobotstore:10000566": {
       "item_code": "irobotstore:10000566",
@@ -60292,9 +60297,9 @@
       ],
       "image_count": 2,
       "title": "ルンバ 105 Combo ロボット掃除機の特長と基本スペック",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-20T10:39:07+09:00",
-      "updated_at": "2026-11-15T10:01:40+09:00",
+      "updated_at": "2026-12-11T10:00:37+09:00",
       "last_checked_at": "2026-11-15T10:01:40+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -60306,7 +60311,8 @@
         "../../../products/appliances/anker-10002525/"
       ],
       "review_changes": 3,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "sportsmario2:10195397": {
       "item_code": "sportsmario2:10195397",
@@ -60360,8 +60366,8 @@
       "title": "On Cloud 6 メンズスニーカーのサイズ感と仕様",
       "status": "published",
       "created_at": "2026-10-20T10:40:51+09:00",
-      "updated_at": "2026-11-21T10:41:44+09:00",
-      "last_checked_at": "2026-11-15T10:01:42+09:00",
+      "updated_at": "2026-12-11T10:00:37+09:00",
+      "last_checked_at": "2026-12-11T10:00:37+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -60427,8 +60433,8 @@
       "title": "ムーニーオヤスミマン 紙おむつ パンツ 4個セットの仕様とサイズ",
       "status": "published",
       "created_at": "2026-10-20T10:42:09+09:00",
-      "updated_at": "2026-11-18T11:17:53+09:00",
-      "last_checked_at": "2026-11-15T10:01:45+09:00",
+      "updated_at": "2026-12-11T10:00:40+09:00",
+      "last_checked_at": "2026-12-11T10:00:40+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -60493,8 +60499,8 @@
       "title": "本ズワイガニ 太脚棒肉 フルポーションを生で楽しむ方法",
       "status": "published",
       "created_at": "2026-10-20T10:43:52+09:00",
-      "updated_at": "2026-12-02T10:42:40+09:00",
-      "last_checked_at": "2026-11-15T10:01:48+09:00",
+      "updated_at": "2026-12-11T10:00:43+09:00",
+      "last_checked_at": "2026-12-11T10:00:43+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 4,
@@ -60558,8 +60564,8 @@
       "title": "DRIP POD専用カプセル 選べる7箱セットの特徴と確認ポイント",
       "status": "published",
       "created_at": "2026-10-20T10:45:11+09:00",
-      "updated_at": "2026-11-15T10:01:50+09:00",
-      "last_checked_at": "2026-11-15T10:01:50+09:00",
+      "updated_at": "2026-12-11T10:00:45+09:00",
+      "last_checked_at": "2026-12-11T10:00:45+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 16,
@@ -60626,8 +60632,8 @@
       "title": "タンスのゲンのローソファ オットマン付きの仕様と特徴",
       "status": "published",
       "created_at": "2026-10-20T10:46:55+09:00",
-      "updated_at": "2026-11-24T10:52:20+09:00",
-      "last_checked_at": "2026-11-15T10:01:52+09:00",
+      "updated_at": "2026-12-11T10:00:47+09:00",
+      "last_checked_at": "2026-12-11T10:00:47+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -60692,8 +60698,8 @@
       "title": "元祖裏起毛カットソーの仕様と特徴をチェック",
       "status": "published",
       "created_at": "2026-10-20T10:48:15+09:00",
-      "updated_at": "2026-11-23T11:00:25+09:00",
-      "last_checked_at": "2026-11-15T10:01:55+09:00",
+      "updated_at": "2026-12-11T10:00:50+09:00",
+      "last_checked_at": "2026-12-11T10:00:50+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -60758,8 +60764,8 @@
       "title": "SanDisk microSDXC 256GB extremeの仕様と対応機器",
       "status": "published",
       "created_at": "2026-10-20T10:51:55+09:00",
-      "updated_at": "2026-11-15T10:01:56+09:00",
-      "last_checked_at": "2026-11-15T10:01:56+09:00",
+      "updated_at": "2026-12-11T10:00:51+09:00",
+      "last_checked_at": "2026-12-11T10:00:51+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -60825,8 +60831,8 @@
       "title": "パナソニックのアイドリングストップ車用カーバッテリー N-S115/A4の特徴と確認点",
       "status": "published",
       "created_at": "2026-10-20T10:53:13+09:00",
-      "updated_at": "2026-11-26T10:52:56+09:00",
-      "last_checked_at": "2026-11-15T10:01:59+09:00",
+      "updated_at": "2026-12-11T10:00:53+09:00",
+      "last_checked_at": "2026-12-11T10:00:53+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 5,
@@ -60892,8 +60898,8 @@
       "title": "titivateフリルヘムニットカーディガンの特徴とサイズ仕様",
       "status": "published",
       "created_at": "2026-10-20T10:54:58+09:00",
-      "updated_at": "2026-11-15T10:02:01+09:00",
-      "last_checked_at": "2026-11-15T10:02:01+09:00",
+      "updated_at": "2026-12-11T10:00:55+09:00",
+      "last_checked_at": "2026-12-11T10:00:55+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
@@ -60958,8 +60964,8 @@
       "title": "パンパース 肌へのいちばん Mはいはいサイズの仕様と特徴",
       "status": "published",
       "created_at": "2026-10-20T10:56:17+09:00",
-      "updated_at": "2026-11-18T11:17:53+09:00",
-      "last_checked_at": "2026-11-15T10:02:04+09:00",
+      "updated_at": "2026-12-11T10:00:58+09:00",
+      "last_checked_at": "2026-12-11T10:00:58+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -61026,8 +61032,8 @@
       "title": "アリエール ジェルボール プロ 部屋干し＆スポーツの特徴と使い方",
       "status": "published",
       "created_at": "2026-10-20T10:57:34+09:00",
-      "updated_at": "2026-11-27T11:04:07+09:00",
-      "last_checked_at": "2026-11-15T10:02:06+09:00",
+      "updated_at": "2026-12-11T10:01:00+09:00",
+      "last_checked_at": "2026-12-11T10:01:00+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 2,
@@ -61224,7 +61230,7 @@
       "title": "メープルバタークッキーの個包装仕様や日持ち・入数を確認",
       "status": "published",
       "created_at": "2026-10-21T10:10:23+09:00",
-      "updated_at": "2026-11-23T11:00:25+09:00",
+      "updated_at": "2026-12-11T10:36:38+09:00",
       "last_checked_at": "2026-11-16T10:00:50+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -61233,7 +61239,7 @@
         "../../../products/food/sucreyshop-10000032/",
         "../../../products/gift/henri-charpentier-10002022/",
         "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/gift/henri-charpentier-10001037/"
+        "../../../products/gift/proudia-10000030/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -61974,16 +61980,16 @@
       "title": "ルンバ プラス 405 コンボ AutoWashの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-10-21T10:30:01+09:00",
-      "updated_at": "2026-11-16T10:01:14+09:00",
+      "updated_at": "2026-12-11T10:36:38+09:00",
       "last_checked_at": "2026-11-16T10:01:14+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
-        "../../../products/appliances/irobotstore-10000558/",
-        "../../../products/appliances/irobotstore-10000566/",
         "../../../products/appliances/irobotstore-10000580/",
-        "../../../products/appliances/anker-10002525/"
+        "../../../products/appliances/anker-10002525/",
+        "../../../products/appliances/anker-10002285/",
+        "../../../products/appliances/roborockjapandirect-10000140/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -64329,7 +64335,7 @@
       "title": "Anker Eufy Robot Vacuum Omni C28の特徴と仕様",
       "status": "published",
       "created_at": "2026-10-22T10:46:35+09:00",
-      "updated_at": "2026-12-03T10:37:37+09:00",
+      "updated_at": "2026-12-11T10:36:38+09:00",
       "last_checked_at": "2026-11-17T10:01:22+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -64338,7 +64344,7 @@
         "../../../products/appliances/anker-10002285/",
         "../../../products/appliances/jyousui-10004280/",
         "../../../products/appliances/irobotstore-10000580/",
-        "../../../products/appliances/irobotstore-10000558/"
+        "../../../products/appliances/irobotstore-10000557/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -65949,16 +65955,16 @@
       "title": "SHISEIDO カラー＋グロウ エンハンサーの特徴と使い方",
       "status": "published",
       "created_at": "2026-10-23T10:40:30+09:00",
-      "updated_at": "2026-11-18T10:01:01+09:00",
+      "updated_at": "2026-12-11T10:36:37+09:00",
       "last_checked_at": "2026-11-18T10:01:01+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/brandshiseido-10000016/",
         "../../../products/beauty/brandshiseido-10000172/",
-        "../../../products/beauty/brandshiseido-10000001/"
+        "../../../products/beauty/brandshiseido-10000001/",
+        "../../../products/beauty/yayoi-cosme-10007685/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -66216,16 +66222,16 @@
       "title": "資生堂 エッセンス スキンスムース ファンデーションの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-10-23T10:45:54+09:00",
-      "updated_at": "2026-11-18T10:01:09+09:00",
+      "updated_at": "2026-12-11T10:36:37+09:00",
       "last_checked_at": "2026-11-18T10:01:09+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
         "../../../products/beauty/brandshiseido-10000001/",
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/rakuten24-11386627/",
-        "../../../products/beauty/attenir-10000252/"
+        "../../../products/beauty/attenir-10000252/",
+        "../../../products/beauty/attenir-10000250/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -69876,16 +69882,16 @@
       "title": "miledaのファンデーションと美容液をチェック",
       "status": "published",
       "created_at": "2026-10-25T10:41:54+09:00",
-      "updated_at": "2026-11-20T10:00:46+09:00",
+      "updated_at": "2026-12-11T10:36:37+09:00",
       "last_checked_at": "2026-11-20T10:00:46+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
       "related": [
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/dalba-10000072/",
         "../../../products/beauty/attenir-10000252/",
-        "../../../products/beauty/attenir-10000250/"
+        "../../../products/beauty/attenir-10000250/",
+        "../../../products/beauty/fancl-shop-10009421/"
       ],
       "review_changes": 2,
       "name_polished": "skip:2026-11-19",
@@ -70829,16 +70835,16 @@
       "title": "エスティローダーのリップスティックセットの内容や特徴",
       "status": "published",
       "created_at": "2026-10-25T11:03:11+09:00",
-      "updated_at": "2026-11-20T10:01:16+09:00",
+      "updated_at": "2026-12-11T10:36:36+09:00",
       "last_checked_at": "2026-11-20T10:01:16+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
         "../../../products/beauty/bobbibrown-10001609/",
-        "../../../products/beauty/esteelauder-10001270/",
         "../../../products/beauty/clinique-10001475/",
-        "../../../products/beauty/lunasol-10000795/"
+        "../../../products/beauty/lunasol-10000795/",
+        "../../../products/beauty/lunasol-10000771/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -70961,7 +70967,7 @@
       "title": "COCOSILKシルク100%枕カバーの特徴と選び方ガイド",
       "status": "published",
       "created_at": "2026-10-25T11:06:15+09:00",
-      "updated_at": "2026-11-22T11:15:44+09:00",
+      "updated_at": "2026-12-11T10:36:36+09:00",
       "last_checked_at": "2026-11-20T10:01:22+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -70969,8 +70975,8 @@
       "related": [
         "../../../products/haircare/shizenshop-10000392/",
         "../../../products/haircare/suisosum-shop-10000247/",
-        "../../../products/health/be-style-10000063/",
-        "../../../products/haircare/kaminidoramawo-10000010/"
+        "../../../products/living/841t-10000361/",
+        "../../../products/health/be-style-10000063/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -72630,16 +72636,16 @@
       "title": "ヒエロラグのサイズと洗濯方法を確認する",
       "status": "published",
       "created_at": "2026-10-26T11:04:35+09:00",
-      "updated_at": "2026-11-24T10:52:17+09:00",
+      "updated_at": "2026-12-11T10:36:36+09:00",
       "last_checked_at": "2026-11-21T10:01:04+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
         "../../../products/interior/tansu-10044019/",
+        "../../../products/interior/neore-10036599/",
         "../../../products/interior/auc-kaei-trading-10000243/",
-        "../../../products/interior/apoloce-10000016/",
-        "../../../products/interior/tansu-10049866/"
+        "../../../products/interior/apoloce-10000016/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-19",
@@ -74043,16 +74049,16 @@
       "title": "スコッティ フラワーパック 3倍長持ち ダブル 75mの特徴と仕様",
       "status": "published",
       "created_at": "2026-10-27T10:56:52+09:00",
-      "updated_at": "2026-11-27T11:04:04+09:00",
+      "updated_at": "2026-12-11T10:36:35+09:00",
       "last_checked_at": "2026-11-22T10:00:45+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/living/chocho-beauty-10000196/",
-        "../../../products/baby/lecdirect-10001752/",
         "../../../products/interior/roomy-10001182/",
-        "../../../products/interior/roomy-10001338/"
+        "../../../products/interior/roomy-10001338/",
+        "../../../products/interior/mercadomercado-10000025/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-19",
@@ -74775,7 +74781,7 @@
       "title": "ホリデープラス低反発ラグマットの仕様と特徴を確認する",
       "status": "published",
       "created_at": "2026-10-27T11:16:00+09:00",
-      "updated_at": "2026-11-24T10:52:17+09:00",
+      "updated_at": "2026-12-11T10:36:35+09:00",
       "last_checked_at": "2026-11-22T10:01:32+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -74784,7 +74790,7 @@
         "../../../products/interior/t-interior-10000338/",
         "../../../products/interior/tansu-10044019/",
         "../../../products/interior/tansu-10049866/",
-        "../../../products/interior/auc-kaei-trading-10000243/"
+        "../../../products/interior/neore-10036599/"
       ],
       "review_changes": 1,
       "name_polished": "2026-11-18",
@@ -78722,16 +78728,16 @@
       "title": "リファ ビューテック ドライヤー SEのサイズと重量を解説",
       "status": "published",
       "created_at": "2026-10-29T11:18:22+09:00",
-      "updated_at": "2026-11-27T11:04:03+09:00",
+      "updated_at": "2026-12-11T10:36:34+09:00",
       "last_checked_at": "2026-11-24T10:01:05+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 4,
       "related": [
         "../../../products/haircare/aibeaute-10001221/",
+        "../../../products/haircare/mtgec-beauty-10002313/",
         "../../../products/haircare/mtgec-beauty-10002376/",
-        "../../../products/haircare/mtgec-beauty-10002127/",
-        "../../../products/haircare/mtgec-beauty-10002142/"
+        "../../../products/haircare/mtgec-beauty-10002127/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -81623,16 +81629,16 @@
       "title": "アラビア ルノ ティーカップ フロストベリーの特徴とサイズ",
       "status": "published",
       "created_at": "2026-10-31T10:40:06+09:00",
-      "updated_at": "2026-11-26T10:00:28+09:00",
+      "updated_at": "2026-12-11T10:36:34+09:00",
       "last_checked_at": "2026-11-26T10:00:28+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
       "related": [
         "../../../products/kitchen/scope-10052258/",
+        "../../../products/kitchen/scope-10095803/",
         "../../../products/kitchen/scope-10032441/",
-        "../../../products/kitchen/scope-10052257/",
-        "../../../products/kitchen/scope-10095805/"
+        "../../../products/kitchen/scope-10052257/"
       ],
       "review_changes": 3,
       "name_polished": "2026-11-17",
@@ -81760,7 +81766,7 @@
       "title": "アラビア ルノ ボウル 17cm フロストベリーの特徴とサイズ感",
       "status": "published",
       "created_at": "2026-10-31T10:45:50+09:00",
-      "updated_at": "2026-11-26T10:00:33+09:00",
+      "updated_at": "2026-12-11T10:36:34+09:00",
       "last_checked_at": "2026-11-26T10:00:33+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -81768,8 +81774,8 @@
       "related": [
         "../../../products/kitchen/scope-10052257/",
         "../../../products/kitchen/scope-10052258/",
-        "../../../products/kitchen/scope-10108500/",
-        "../../../products/kitchen/scope-10032441/"
+        "../../../products/kitchen/scope-10095803/",
+        "../../../products/kitchen/scope-10108500/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-17",
@@ -83464,16 +83470,16 @@
       "title": "アラビア ルノ ボウル 13cmの使い勝手と容量を整理",
       "status": "published",
       "created_at": "2026-11-01T10:11:11+09:00",
-      "updated_at": "2026-11-27T10:00:19+09:00",
+      "updated_at": "2026-12-11T10:36:33+09:00",
       "last_checked_at": "2026-11-27T10:00:19+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 4,
       "related": [
         "../../../products/kitchen/scope-10052258/",
+        "../../../products/kitchen/scope-10095803/",
         "../../../products/kitchen/scope-10052257/",
-        "../../../products/kitchen/scope-10095805/",
-        "../../../products/kitchen/scope-10069461/"
+        "../../../products/kitchen/scope-10095805/"
       ],
       "review_changes": 3,
       "name_polished": "2026-11-17",
@@ -83796,16 +83802,16 @@
       "title": "アラビア ルノ コーヒーカップ フロストベリー 容量180ml 磁器製",
       "status": "published",
       "created_at": "2026-11-01T10:27:45+09:00",
-      "updated_at": "2026-11-27T10:00:28+09:00",
+      "updated_at": "2026-12-11T10:36:33+09:00",
       "last_checked_at": "2026-11-27T10:00:28+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/kitchen/scope-10095803/",
         "../../../products/kitchen/scope-10052258/",
         "../../../products/kitchen/scope-10095804/",
-        "../../../products/kitchen/scope-10108232/",
-        "../../../products/kitchen/scope-10108500/"
+        "../../../products/kitchen/scope-10108232/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-17",
@@ -88174,16 +88180,16 @@
       "title": "Roomba Mini + AutoEmpty ルンバ ミニの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-11-03T10:40:12+09:00",
-      "updated_at": "2026-11-29T10:00:30+09:00",
+      "updated_at": "2026-12-11T10:36:32+09:00",
       "last_checked_at": "2026-11-29T10:00:30+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
       "related": [
-        "../../../products/appliances/irobotstore-10000566/",
-        "../../../products/appliances/irobotstore-10000558/",
         "../../../products/appliances/irobotstore-10000557/",
-        "../../../products/appliances/anker-10002525/"
+        "../../../products/appliances/anker-10002525/",
+        "../../../products/appliances/anker-10002285/",
+        "../../../products/appliances/roborockjapandirect-10000140/"
       ],
       "review_changes": 1,
       "name_polished": "skip:2026-11-16",
@@ -88307,7 +88313,7 @@
       "title": "アラビア ムーミン マグ ウィンターナイトグローの特徴と仕様",
       "status": "published",
       "created_at": "2026-11-03T10:43:01+09:00",
-      "updated_at": "2026-11-29T10:00:36+09:00",
+      "updated_at": "2026-12-11T10:36:32+09:00",
       "last_checked_at": "2026-11-29T10:00:36+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -88315,8 +88321,8 @@
       "related": [
         "../../../products/kitchen/scope-10032441/",
         "../../../products/kitchen/scope-10052258/",
-        "../../../products/kitchen/scope-10093822/",
-        "../../../products/kitchen/scope-10052257/"
+        "../../../products/kitchen/scope-10095803/",
+        "../../../products/kitchen/scope-10093822/"
       ],
       "review_changes": 1,
       "name_polished": "skip:2026-11-16",
@@ -88374,7 +88380,7 @@
       "title": "チャップアップ薬用育毛剤2本セットの特徴と成分を整理",
       "status": "published",
       "created_at": "2026-11-03T10:44:21+09:00",
-      "updated_at": "2026-11-29T10:00:37+09:00",
+      "updated_at": "2026-12-11T10:36:32+09:00",
       "last_checked_at": "2026-11-29T10:00:37+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -88383,7 +88389,7 @@
         "../../../products/haircare/s-heart-s-10000001/",
         "../../../products/haircare/chap-up-10000016/",
         "../../../products/haircare/etvos-10000722/",
-        "../../../products/haircare/re-ine-10001467/"
+        "../../../products/haircare/mtgec-beauty-10002313/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-16",
@@ -91264,7 +91270,7 @@
       "title": "豪華福福 讃岐うどんセットの内容と賞味期限を整理",
       "status": "published",
       "created_at": "2026-11-04T10:55:08+09:00",
-      "updated_at": "2026-11-30T10:01:09+09:00",
+      "updated_at": "2026-12-11T10:36:32+09:00",
       "last_checked_at": "2026-11-30T10:01:09+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -91273,7 +91279,7 @@
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/okashi-10000308/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/e-cha-10002295/"
+        "../../../products/gift/proudia-10000030/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -97180,7 +97186,7 @@
       "title": "アンリ・シャルパンティエ フィナンシェ・マドレーヌ詰合せの内容と選び方",
       "status": "published",
       "created_at": "2026-11-07T11:16:09+09:00",
-      "updated_at": "2026-12-03T10:00:52+09:00",
+      "updated_at": "2026-12-11T10:36:31+09:00",
       "last_checked_at": "2026-12-03T10:00:52+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -97189,7 +97195,7 @@
         "../../../products/gift/henri-charpentier-10002022/",
         "../../../products/gift/henri-charpentier-10002080/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/proudia-10000030/"
       ],
       "review_changes": 1,
       "name_polished": "2026-11-14",
@@ -98464,7 +98470,7 @@
       "title": "オルナオーガニック ヘアバームの仕様と特徴を確認",
       "status": "published",
       "created_at": "2026-11-08T10:58:55+09:00",
-      "updated_at": "2026-12-04T10:00:36+09:00",
+      "updated_at": "2026-12-11T10:36:30+09:00",
       "last_checked_at": "2026-12-04T10:00:36+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -98473,7 +98479,7 @@
         "../../../products/haircare/suisosum-shop-10000247/",
         "../../../products/haircare/tsurunishi-10001229/",
         "../../../products/haircare/tsurunishi-10001040/",
-        "../../../products/haircare/tsurunishi-10001212/"
+        "../../../products/haircare/tsurunishi-10001031/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -101227,16 +101233,16 @@
       "title": "Aooka 封筒式シルク枕カバーの特徴とサイズ",
       "status": "published",
       "created_at": "2026-11-09T11:22:48+09:00",
-      "updated_at": "2026-12-05T10:00:54+09:00",
+      "updated_at": "2026-12-11T10:36:30+09:00",
       "last_checked_at": "2026-12-05T10:00:54+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/living/841t-10000361/",
         "../../../products/haircare/shizenshop-10000392/",
         "../../../products/health/be-style-10000063/",
-        "../../../products/interior/bathroom-10003467/",
-        "../../../products/interior/bathroom-10002284/"
+        "../../../products/interior/bathroom-10003467/"
       ],
       "review_changes": 3,
       "name_polished": "2026-11-14",
@@ -101896,16 +101902,16 @@
       "title": "アラビア ルノ オーバルボウル 23cmの特徴と使い方",
       "status": "published",
       "created_at": "2026-11-10T10:43:09+09:00",
-      "updated_at": "2026-12-06T10:00:13+09:00",
+      "updated_at": "2026-12-11T10:36:30+09:00",
       "last_checked_at": "2026-12-06T10:00:13+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/kitchen/scope-10095803/",
         "../../../products/kitchen/scope-10052257/",
         "../../../products/kitchen/scope-10052258/",
-        "../../../products/kitchen/scope-10095805/",
-        "../../../products/kitchen/scope-10108500/"
+        "../../../products/kitchen/scope-10095805/"
       ],
       "review_changes": 1,
       "name_polished": "2026-11-13",
@@ -104714,7 +104720,7 @@
       "title": "国産栗と砂糖で作る栗きんとんの特徴と贈り物としての活用方法",
       "status": "published",
       "created_at": "2026-11-11T11:15:16+09:00",
-      "updated_at": "2026-12-07T10:00:39+09:00",
+      "updated_at": "2026-12-11T10:36:29+09:00",
       "last_checked_at": "2026-12-07T10:00:39+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -104723,7 +104729,7 @@
         "../../../products/gift/okashi-10000317/",
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/rl-waffle-10000013/"
+        "../../../products/gift/proudia-10000030/"
       ],
       "review_changes": 2,
       "name_polished": "2026-11-13",
@@ -106695,16 +106701,16 @@
       "title": "エトヴォス リラクシングマッサージブラシの特徴と違い",
       "status": "published",
       "created_at": "2026-11-12T10:51:23+09:00",
-      "updated_at": "2026-12-08T10:00:28+09:00",
+      "updated_at": "2026-12-11T10:36:29+09:00",
       "last_checked_at": "2026-12-08T10:00:28+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/haircare/suisosum-shop-10000247/",
+        "../../../products/haircare/tsurunishi-10001031/",
         "../../../products/haircare/kerastase-varie-10000003/",
-        "../../../products/haircare/kerastase-varie-10000005/",
-        "../../../products/haircare/moroccanoil-10000012/"
+        "../../../products/haircare/kerastase-varie-10000005/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -108753,7 +108759,7 @@
       "item_name": "イッタラ ティーマ プレート12cm [ Iittala Teema ]",
       "display_name": "イッタラ ティーマ プレート 12cm",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.bd4chfce.g00pkggo.bd4cif8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fiitteep12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fscope%2Fi%2F10032441%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.bd4chfce.g00pkggo.bd4cif8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fiitteep12%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.bd4chfce.g00pkggo.bd4cif8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fiitteep12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fscope%2Fi%2F10032441%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "kitchen",
       "category_label": "キッチン",
       "keyword": "",
@@ -108800,18 +108806,20 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:16:00+09:00",
-      "updated_at": "2026-11-15T10:16:00+09:00",
-      "last_checked_at": "2026-11-15T10:16:00+09:00",
+      "updated_at": "2026-12-11T10:36:28+09:00",
+      "last_checked_at": "2026-12-11T10:01:15+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
         "../../../products/kitchen/scope-10052258/",
         "../../../products/kitchen/scope-10069461/",
-        "../../../products/kitchen/scope-10093822/",
-        "../../../products/kitchen/scope-10052257/"
+        "../../../products/kitchen/scope-10095803/",
+        "../../../products/kitchen/scope-10093822/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "auc-ningyohonpo:10002868": {
       "item_code": "auc-ningyohonpo:10002868",
@@ -108819,7 +108827,7 @@
       "item_name": "【30%OFFクーポン】クリスマスツリー おしゃれ かわいい 北欧 90cm 120cm 150cm 180cm 210cm 240cm 高級 ドイツトウヒツリー オーナメント 飾り セット なし ツリー ヌードツリー スリム Eurpot 2025ver.",
       "display_name": "Eurpot ドイツトウヒツリー",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r30do.bd4ch0b8.g00r30do.bd4cide5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-ningyohonpo%2Feurpot180%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-ningyohonpo%2Fi%2F10002868%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r30do.bd4ch0b8.g00r30do.bd4cide5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-ningyohonpo%2Feurpot180%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r30do.bd4ch0b8.g00r30do.bd4cide5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-ningyohonpo%2Feurpot180%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-ningyohonpo%2Fi%2F10002868%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "interior",
       "category_label": "収納・インテリア",
       "keyword": "",
@@ -108866,8 +108874,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:33:47+09:00",
-      "updated_at": "2026-12-01T10:32:41+09:00",
-      "last_checked_at": "2026-11-15T10:33:47+09:00",
+      "updated_at": "2026-12-11T10:01:18+09:00",
+      "last_checked_at": "2026-12-11T10:01:18+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
@@ -108877,7 +108885,9 @@
         "../../../products/interior/auc-ningyohonpo-10001953/",
         "../../../products/interior/roomy-10000490/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "kyowashokken:10000095": {
       "item_code": "kyowashokken:10000095",
@@ -108885,7 +108895,7 @@
       "item_name": "むむむだし 鶏ガラスープの素 無添加 無添加だし 鶏がら 離乳食にもOK 化学調味料 酵母エキス 不使用 中華スープ 中華だし",
       "display_name": "むむむだし 鶏ガラスープの素 無添加 無添加だし 鶏がら 離乳食にもOK",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t1x2o.bd4chc37.g00t1x2o.bd4ci529/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyowashokken%2Fmumumu-chb-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyowashokken%2Fi%2F10000095%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t1x2o.bd4chc37.g00t1x2o.bd4ci529/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyowashokken%2Fmumumu-chb-01%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t1x2o.bd4chc37.g00t1x2o.bd4ci529/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyowashokken%2Fmumumu-chb-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyowashokken%2Fi%2F10000095%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
@@ -108933,8 +108943,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:37:11+09:00",
-      "updated_at": "2026-12-07T10:54:02+09:00",
-      "last_checked_at": "2026-11-15T10:37:11+09:00",
+      "updated_at": "2026-12-11T10:01:20+09:00",
+      "last_checked_at": "2026-12-11T10:01:20+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
@@ -108944,7 +108954,9 @@
         "../../../products/food/calinuts-10000152/",
         "../../../products/food/calinuts-10000078/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "p-antiaging:10000437": {
       "item_code": "p-antiaging:10000437",
@@ -108952,7 +108964,7 @@
       "item_name": "《10%OFF★11/12 10:00〜11/25 01:59》【乾燥小じわ*・ハリケア】ザ クレンジングバーム 赤 バーム クレンジング 保湿 ハリ メイク落とし 化粧落とし スキンケア ウォータープルーフ W洗顔不要 まつエク duo デュオ",
       "display_name": "ザ クレンジングバーム 赤 バーム クレンジング 保湿 ハリ メイク落とし",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tye2o.bd4ch026.g00tye2o.bd4ci1a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-antiaging%2Fbalm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-antiaging%2Fi%2F10000437%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tye2o.bd4ch026.g00tye2o.bd4ci1a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-antiaging%2Fbalm%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tye2o.bd4ch026.g00tye2o.bd4ci1a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-antiaging%2Fbalm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-antiaging%2Fi%2F10000437%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "beauty",
       "category_label": "美容・スキンケア",
       "keyword": "",
@@ -108999,8 +109011,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:38:42+09:00",
-      "updated_at": "2026-11-15T10:38:42+09:00",
-      "last_checked_at": "2026-11-15T10:38:42+09:00",
+      "updated_at": "2026-12-11T10:01:22+09:00",
+      "last_checked_at": "2026-12-11T10:01:22+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -109010,7 +109022,9 @@
         "../../../products/beauty/clinique-10001382/",
         "../../../products/beauty/yunth-10000000/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "suntorywellness:10000018": {
       "item_code": "suntorywellness:10000018",
@@ -109029,7 +109043,7 @@
       "item_name": "【週末限定P5倍 13日12時〜】【最安値に挑戦中】ラグ ラグマット 洗える オールシーズン 北欧 2畳 3畳 防ダニ 滑り止め付 ホットカーペット対応 カーペット ラグマット シャギーラグ おしゃれ 厚手 絨毯 防音 抗菌防臭 送料無料",
       "display_name": "洗える シャギーラグ ラグマット",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaoeo.bd4ch937.g00uaoeo.bd4cie1a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhomfine%2Fhfj002-185%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhomfine%2Fi%2F10000004%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaoeo.bd4ch937.g00uaoeo.bd4cie1a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhomfine%2Fhfj002-185%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uaoeo.bd4ch937.g00uaoeo.bd4cie1a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhomfine%2Fhfj002-185%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhomfine%2Fi%2F10000004%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "interior",
       "category_label": "収納・インテリア",
       "keyword": "",
@@ -109077,18 +109091,20 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:42:51+09:00",
-      "updated_at": "2026-11-15T11:19:10+09:00",
-      "last_checked_at": "2026-11-15T10:42:51+09:00",
+      "updated_at": "2026-12-11T10:36:28+09:00",
+      "last_checked_at": "2026-12-11T10:01:24+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
         "../../../products/interior/futon-colors-10000194/",
         "../../../products/interior/t-interior-10000338/",
-        "../../../products/living/vlab-10000461/",
-        "../../../products/living/halindustry-10000000/"
+        "../../../products/interior/neore-10036599/",
+        "../../../products/living/vlab-10000461/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "quads:10000093": {
       "item_code": "quads:10000093",
@@ -109107,7 +109123,7 @@
       "item_name": "エントリーでポイント10倍 ハミューレ ストレッチダウンパーカー HMU-2632 メンズ 2026 防寒 ジャケット 極寒 真冬 撥水 700FP カジュアル おしゃれ アウター ジャンパー 北海道 プロノ Prono HAMURE",
       "display_name": "ハミューレ ストレッチダウンパーカー HMU-2632",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qpalo.bd4cha16.g00qpalo.bd4ci9c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pronostore%2Fhmu-2008%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-pronostore%2Fi%2F10002641%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qpalo.bd4cha16.g00qpalo.bd4ci9c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pronostore%2Fhmu-2008%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qpalo.bd4cha16.g00qpalo.bd4ci9c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-pronostore%2Fhmu-2008%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-pronostore%2Fi%2F10002641%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
       "category": "sports-outdoor",
       "category_label": "スポーツ・アウトドア",
       "keyword": "",
@@ -109154,8 +109170,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:48:03+09:00",
-      "updated_at": "2026-11-15T10:48:03+09:00",
-      "last_checked_at": "2026-11-15T10:48:03+09:00",
+      "updated_at": "2026-12-11T10:01:27+09:00",
+      "last_checked_at": "2026-12-11T10:01:27+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
@@ -109165,7 +109181,9 @@
         "../../../products/pet/auc-r-style-10000367/",
         "../../../products/fashion/renfrojapan-10000086/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "shiny-mart:10012977": {
       "item_code": "shiny-mart:10012977",
@@ -109329,8 +109347,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:54:44+09:00",
-      "updated_at": "2026-11-15T11:19:10+09:00",
-      "last_checked_at": "2026-11-15T10:54:44+09:00",
+      "updated_at": "2026-12-11T10:01:29+09:00",
+      "last_checked_at": "2026-12-11T10:01:29+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 5,
@@ -109340,7 +109358,9 @@
         "../../../products/living/twinklegoods-10000055/",
         "../../../products/living/yamayuu-10014301/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "roomy:10000536": {
       "item_code": "roomy:10000536",
@@ -109416,8 +109436,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:56:55+09:00",
-      "updated_at": "2026-11-15T10:56:55+09:00",
-      "last_checked_at": "2026-11-15T10:56:55+09:00",
+      "updated_at": "2026-12-11T10:01:32+09:00",
+      "last_checked_at": "2026-12-11T10:01:32+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
@@ -109427,7 +109447,9 @@
         "../../../products/appliances/enetroom-10181071/",
         "../../../products/appliances/irisplaza-r-10143883/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "haoxie:10000256": {
       "item_code": "haoxie:10000256",
@@ -109492,8 +109514,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T10:59:44+09:00",
-      "updated_at": "2026-11-15T10:59:44+09:00",
-      "last_checked_at": "2026-11-15T10:59:44+09:00",
+      "updated_at": "2026-12-11T10:01:35+09:00",
+      "last_checked_at": "2026-12-11T10:01:35+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -109503,7 +109525,9 @@
         "../../../products/kitchen/kitchenavi-10000408/",
         "../../../products/kitchen/e-kitchen-10096368/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "ugreen-gear:10000562": {
       "item_code": "ugreen-gear:10000562",
@@ -109567,8 +109591,8 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-15T11:01:53+09:00",
-      "updated_at": "2026-11-15T11:01:53+09:00",
-      "last_checked_at": "2026-11-15T11:01:53+09:00",
+      "updated_at": "2026-12-11T10:01:37+09:00",
+      "last_checked_at": "2026-12-11T10:01:37+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 8,
@@ -109578,7 +109602,9 @@
         "../../../products/living/sukoyakakomachi-10000015/",
         "../../../products/living/ienolabo-10001084/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "kado-select:10000106": {
       "item_code": "kado-select:10000106",
@@ -114725,7 +114751,7 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-22T10:54:51+09:00",
-      "updated_at": "2026-11-23T11:00:15+09:00",
+      "updated_at": "2026-12-11T10:36:27+09:00",
       "last_checked_at": "2026-11-22T10:54:51+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -114734,7 +114760,7 @@
         "../../../products/health/mishii-list-10000035/",
         "../../../products/health/comodesukoyaka-10000643/",
         "../../../products/fashion/shirohato-10188450/",
-        "../../../products/fashion/renfrojapan-10000513/"
+        "../../../products/living/841t-10000361/"
       ],
       "review_changes": 3
     },
@@ -116137,7 +116163,7 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-24T10:28:55+09:00",
-      "updated_at": "2026-11-24T10:28:55+09:00",
+      "updated_at": "2026-12-11T10:36:27+09:00",
       "last_checked_at": "2026-11-24T10:28:55+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -116146,7 +116172,7 @@
         "../../../products/interior/auc-kaei-trading-10000243/",
         "../../../products/interior/tansu-10049866/",
         "../../../products/interior/t-interior-10000338/",
-        "../../../products/interior/tansu-10057010/"
+        "../../../products/interior/neore-10036599/"
       ],
       "review_changes": 3
     },
@@ -116650,7 +116676,7 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-11-25T10:32:20+09:00",
-      "updated_at": "2026-11-30T10:58:56+09:00",
+      "updated_at": "2026-12-11T10:36:27+09:00",
       "last_checked_at": "2026-11-25T10:32:20+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -116659,7 +116685,7 @@
         "../../../products/food/zaiho-10000270/",
         "../../../products/food/e-cha-10002295/",
         "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/sosuke-10000619/"
+        "../../../products/food/henri-charpentier-10001741/"
       ],
       "review_changes": 2
     },
@@ -121940,7 +121966,7 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-12-03T10:24:01+09:00",
-      "updated_at": "2026-12-08T11:05:32+09:00",
+      "updated_at": "2026-12-11T10:36:26+09:00",
       "last_checked_at": "2026-12-03T10:24:01+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -121948,8 +121974,8 @@
       "related": [
         "../../../products/food/suzuyaebisudo-10000572/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/yokumoku-10000418/",
-        "../../../products/food/e-cha-10002295/"
+        "../../../products/gift/proudia-10000030/",
+        "../../../products/food/yokumoku-10000418/"
       ],
       "review_changes": 3
     },
@@ -124228,16 +124254,16 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-12-06T10:13:44+09:00",
-      "updated_at": "2026-12-08T11:05:32+09:00",
+      "updated_at": "2026-12-11T10:36:25+09:00",
       "last_checked_at": "2026-12-06T10:13:44+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 5,
       "related": [
         "../../../products/living/rakuten24-11304301/",
-        "../../../products/baby/lecdirect-10001752/",
         "../../../products/living/rakuten24-11163653/",
-        "../../../products/living/d-fit-10001324/"
+        "../../../products/living/d-fit-10001324/",
+        "../../../products/living/rakuten24-11128644/"
       ],
       "review_changes": 4
     },
@@ -125584,7 +125610,7 @@
       "name_polished": "new",
       "status": "published",
       "created_at": "2026-12-08T10:32:41+09:00",
-      "updated_at": "2026-12-08T10:32:41+09:00",
+      "updated_at": "2026-12-11T10:36:25+09:00",
       "last_checked_at": "2026-12-08T10:32:41+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -125593,7 +125619,7 @@
         "../../../products/living/rakuten24-10674449/",
         "../../../products/living/auc-risecreation-10005320/",
         "../../../products/living/irisplaza-r-10149446/",
-        "../../../products/baby/lecdirect-10001752/"
+        "../../../products/interior/roomy-10014577/"
       ],
       "review_changes": 2
     },
@@ -127503,19 +127529,863 @@
         "../../../products/kitchen/irisplaza-r-10149259/"
       ],
       "review_changes": 2
+    },
+    "auc-garlic:10000608": {
+      "item_code": "auc-garlic:10000608",
+      "slug": "auc-garlic-10000608",
+      "item_name": "純ココアパウダー 500g 【送料無料】【メール便で郵便ポストにお届け】【代引不可】【時間指定不可】 香料不使用 砂糖不使用 無香料 カカオポリフェノール ピュアココア ミネラル 食物繊維 飲料ココア 料理にも使える [05] NICHIGA(ニチガ)",
+      "display_name": "NICHIGA 純ココアパウダー 500g",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qwojo.bd4ch3fd.g00qwojo.bd4cicdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-garlic%2Fcocoap-500m%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-garlic%2Fi%2F10000608%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qwojo.bd4ch3fd.g00qwojo.bd4cicdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-garlic%2Fcocoap-500m%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "純ココアパウダー",
+      "keywords": [
+        "純ココアパウダー",
+        "ピュアココア",
+        "砂糖不使用",
+        "無香料",
+        "NICHIGA",
+        "500g"
+      ],
+      "related_needs": [
+        "計量スプーン",
+        "天然甘味料（エリスリトールなど）",
+        "製菓用小麦粉・米粉",
+        "密閉保存容器"
+      ],
+      "primary_score": 68.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 13.2,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 43
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 95.2,
+      "lp_path": "products/food/auc-garlic-10000608/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/food/auc-garlic-10000608/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-garlic/cabinet/05816218/r-cocoap_500m.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-garlic/cabinet/05816218/cocoapwd1-r500gm.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-garlic/cabinet/05816218/cocoapwd1_500g-2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "NICHIGA純ココアパウダー500gの原材料や使い方と注意点",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:06:23+09:00",
+      "updated_at": "2026-12-11T10:06:23+09:00",
+      "last_checked_at": "2026-12-11T10:06:23+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/food/jcrops-10000347/",
+        "../../../products/food/jcrops-10001511/",
+        "../../../products/food/fuchigami-10000028/",
+        "../../../products/food/fuchigami-10000003/"
+      ],
+      "review_changes": 3
+    },
+    "happymag:10000208": {
+      "item_code": "happymag:10000208",
+      "item_name": "＼2個セットに1個プレゼント 20％OFFクーポン／【2点購入でポイント5倍 3点で10倍】バスソルト 1袋 45回分 600g 入浴剤 追い焚きできる 1個 2個 3個 5個 セット マグネシウム 塩化マグネシウム 天然 塩 浄化 子供 風呂 送料無料 EPSOPIA エプソピア RSL出荷",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tgejo.bd4ch307.g00tgejo.bd4ci2ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappymag%2F2set-epsopia-600%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 66.6,
+      "created_at": "2026-12-11T10:06:31+09:00",
+      "updated_at": "2026-12-11T10:06:31+09:00"
+    },
+    "scope:10095803": {
+      "item_code": "scope:10095803",
+      "slug": "scope-10095803",
+      "item_name": "【12月11日9:59まで期間限定価格】アラビア ルノ プレート 14cm フロストベリー [ Arabia Runo Frostberry ] 取り皿 デザート皿 北欧食器",
+      "display_name": "アラビア ルノ プレート 14cm フロストベリー",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.bd4chfce.g00pkggo.bd4cif8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fara23e11111%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fscope%2Fi%2F10095803%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.bd4chfce.g00pkggo.bd4cif8c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fara23e11111%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "kitchen",
+      "category_label": "キッチン",
+      "keyword": "",
+      "product_type": "プレート",
+      "keywords": [
+        "アラビア",
+        "ルノ",
+        "フロストベリー",
+        "プレート 14cm",
+        "北欧食器",
+        "スコープ"
+      ],
+      "related_needs": [
+        "アラビア ルノ コーヒーカップ",
+        "アラビア ルノ プレート 11.5cm",
+        "アラビア ルノ プレート 16.5cm",
+        "サービングプラター"
+      ],
+      "primary_score": 63.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.7,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 20
+      },
+      "ai_scores": {
+        "problem_solving": 9,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 85.7,
+      "lp_path": "products/kitchen/scope-10095803/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/kitchen/scope-10095803/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/scope/cabinet/arabia2/ara23e11111_a_im06.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/scope/cabinet/arabia2/ara23e11111_a_im08.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "ルノ プレート 14cmの使い道とサイズ感・注意点まとめ",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:09:12+09:00",
+      "updated_at": "2026-12-11T10:09:12+09:00",
+      "last_checked_at": "2026-12-11T10:09:12+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 6,
+      "related": [
+        "../../../products/kitchen/scope-10095804/",
+        "../../../products/kitchen/scope-10095805/",
+        "../../../products/kitchen/scope-10108232/",
+        "../../../products/kitchen/scope-10052257/"
+      ],
+      "review_changes": 3
+    },
+    "mr-mango:10000391": {
+      "item_code": "mr-mango:10000391",
+      "item_name": "【タイムセール277円オフ＆P最大20倍＆400円クーポンあり】＼自然のまんまマンゴー／ドライマンゴー 無添加 砂糖不使用 70g×3袋マンゴー100％ 完熟マンゴー ドライフルーツ 個包装 小分け 送料無料 買いまわり ポイント消化 ミスターマンゴー",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r6yto.bd4ch8e1.g00r6yto.bd4ci39b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmr-mango%2Fdrymango100p70x3sp%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 62.6,
+      "created_at": "2026-12-11T10:09:13+09:00",
+      "updated_at": "2026-12-11T10:09:13+09:00"
+    },
+    "mtgec-beauty:10002313": {
+      "item_code": "mtgec-beauty:10002313",
+      "slug": "mtgec-beauty-10002313",
+      "item_name": "【公式】リファイオンケアブラシプレミアム クリスマス プレゼント スカルプブラシ シャンプーブラシ ReFa ブラシ 頭皮ケア ヘアケア 引っ越し ヘアブラシ 毛穴 洗浄 お風呂 ギフト サラサラ ヘアケア 退職 入学 就職 祝い",
+      "display_name": "ReFa リファイオンケアブラシプレミアム",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.bd4ch274.g00r20go.bd4ci948/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1200620101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmtgec-beauty%2Fi%2F10002313%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.bd4ch274.g00r20go.bd4ci948/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1200620101%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "haircare",
+      "category_label": "ヘアケア",
+      "keyword": "",
+      "product_type": "スカルプブラシ",
+      "keywords": [
+        "ReFa",
+        "リファ",
+        "イオンケアブラシプレミアム",
+        "スカルプブラシ",
+        "頭皮ケア",
+        "ヘアブラシ"
+      ],
+      "related_needs": [
+        "スカルプシャンプー",
+        "トリートメント",
+        "ヘアオイル",
+        "速乾ヘアドライタオル"
+      ],
+      "primary_score": 63.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.4,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 63
+      },
+      "ai_scores": {
+        "problem_solving": 11,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 87.9,
+      "lp_path": "products/haircare/mtgec-beauty-10002313/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/haircare/mtgec-beauty-10002313/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0146447703.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/06277055/2026_refa_winter/imgrc0145060508.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/mtgec-beauty/cabinet/refa/brush_premium/imgrc0142630789.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "リファ イオンケアブラシプレミアムの仕様やスタンド・モデルの違い",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:12:55+09:00",
+      "updated_at": "2026-12-11T10:36:24+09:00",
+      "last_checked_at": "2026-12-11T10:12:55+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/haircare/tsurunishi-10001031/",
+        "../../../products/haircare/kerastase-varie-10000003/",
+        "../../../products/haircare/kerastase-varie-10000005/",
+        "../../../products/haircare/moroccanoil-10000012/"
+      ],
+      "review_changes": 2
+    },
+    "funtastic:10000166": {
+      "item_code": "funtastic:10000166",
+      "item_name": "＼ラストチャンス 15％OFF／【新デザイン】 ナイトブラ 育乳 ブラジャー 育乳ブラ 小胸 ノンワイヤー バストアップ 自胸 脇高 フロントホック ノンワイヤーブラ かわいい 谷間 脇肉 夜 ブラ 楽 横流れ 防止 補正ブラ 産後 補正下着 大きいサイズ 20代 30代 春",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tfamo.bd4ch615.g00tfamo.bd4ci841/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuntastic%2Fcubr002%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 63.0,
+      "created_at": "2026-12-11T10:12:56+09:00",
+      "updated_at": "2026-12-11T10:12:56+09:00"
+    },
+    "sawaicoffee-tea:10002883": {
+      "item_code": "sawaicoffee-tea:10002883",
+      "slug": "sawaicoffee-tea-10002883",
+      "item_name": "【スーパーSALE 半額】 澤井珈琲｜送料無料 コーヒー コーヒー豆 コーヒー粉 珈琲豆 豆のまま \"目指したのは至高に輝くブルーの珈琲\" 極上のブルーエンブレム 400g×2袋 2種 飲み比べ 香り高い 癒しの時間 大容量 エクアドル ブラジル 中強煎り グアテマラ 【RD】 【TS】",
+      "display_name": "澤井珈琲 極上のブルーエンブレム 400g×2袋",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00powbo.bd4chef9.g00powbo.bd4ci713/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-beb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10002883%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00powbo.bd4chef9.g00powbo.bd4ci713/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-beb%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "レギュラーコーヒー豆・粉",
+      "keywords": [
+        "澤井珈琲",
+        "ブルーエンブレム",
+        "コーヒー豆",
+        "コーヒー粉",
+        "ハイロースト",
+        "飲み比べ"
+      ],
+      "related_needs": [
+        "コーヒードリッパー・ペーパーフィルター",
+        "手動または電動のコーヒーミル",
+        "コーヒー豆保存用キャニスター・密閉容器"
+      ],
+      "primary_score": 63.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.4,
+        "rating": 8.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 92
+      },
+      "ai_scores": {
+        "problem_solving": 11,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 87.0,
+      "lp_path": "products/food/sawaicoffee-tea-10002883/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/food/sawaicoffee-tea-10002883/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/renewal/ac-sale-beb_02_2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sawaicoffee-tea/cabinet/renewal/ac-sale-beb_03.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "澤井珈琲ブルーエンブレム800gの焙煎度や挽き方の違いを解説",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:16:13+09:00",
+      "updated_at": "2026-12-11T10:16:13+09:00",
+      "last_checked_at": "2026-12-11T10:16:13+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/sawaicoffee-tea-10004781/",
+        "../../../products/food/dripcoffee-10000184/",
+        "../../../products/kitchen/kitchenavi-10000408/",
+        "../../../products/kitchen/kitchenavi-10000414/"
+      ],
+      "review_changes": 4
+    },
+    "grav-online:10000035": {
+      "item_code": "grav-online:10000035",
+      "slug": "grav-online-10000035",
+      "item_name": "【20％OFFクーポン→2,004円〜！スーパーSALE!】コンパクト 財布 レディース 本革 財布 ブランド 大容量 革 薄い 薄型財布 使いやすい 小銭入れ L字ファスナー スキミング防止 カード入れ 薄型 ミニ財布 スリム プレゼント ギフト おしゃれ 軽量 誕生日 GRAV",
+      "display_name": "GRAV 本革 ミニ財布 L字ファスナー",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uk98o.bd4ch3ac.g00uk98o.bd4cie85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrav-online%2Fgrv0500201%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrav-online%2Fi%2F10000035%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uk98o.bd4ch3ac.g00uk98o.bd4cie85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrav-online%2Fgrv0500201%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "L字ファスナーミニ財布",
+      "keywords": [
+        "GRAV",
+        "ミニ財布",
+        "本革財布",
+        "L字ファスナー",
+        "薄型財布",
+        "スキミング防止"
+      ],
+      "related_needs": [
+        "ミニショルダーバッグ",
+        "フラグメントケース",
+        "キーケース",
+        "カードケース"
+      ],
+      "primary_score": 62.5,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.6,
+        "rating": 7.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 82
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 87.5,
+      "lp_path": "products/fashion/grav-online-10000035/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/fashion/grav-online-10000035/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/grav-online/cabinet/event/20cpss_grv0500301.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/grav-online/cabinet/10684478/grv30106_lp_top.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/grav-online/cabinet/10684478/grv0500301_r_t01.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "GRAV本革L字ミニ財布の仕様とサイズ感｜適した使い方を整理",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:18:36+09:00",
+      "updated_at": "2026-12-11T10:18:36+09:00",
+      "last_checked_at": "2026-12-11T10:18:36+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/fashion/morevalue-10000197/",
+        "../../../products/fashion/rareleak-10004456/",
+        "../../../products/fashion/morevalue-10000243/",
+        "../../../products/fashion/eunicedress-10001641/"
+      ],
+      "review_changes": 2
+    },
+    "proudia:10000030": {
+      "item_code": "proudia:10000030",
+      "slug": "proudia-10000030",
+      "item_name": "ガトーフェスタハラダ　SS1　スペシャル・セレクション　スイーツ お菓子 ギフト プレゼント 秋 冬 挨拶 残暑御見舞贈答品 パーティー 七五三　お歳暮",
+      "display_name": "ガトーフェスタハラダ スペシャル・セレクション SS1",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00typdo.bd4chbfa.g00typdo.bd4ci159/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproudia%2F10000030%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fproudia%2Fi%2F10000030%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00typdo.bd4chbfa.g00typdo.bd4ci159/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproudia%2F10000030%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "ラスク・焼き菓子詰め合わせ",
+      "keywords": [
+        "ガトーフェスタハラダ",
+        "ラスク",
+        "ギフト",
+        "詰め合わせ",
+        "お歳暮",
+        "手土産"
+      ],
+      "related_needs": [
+        "クッキー詰め合わせ",
+        "チョコレート菓子",
+        "洋菓子ギフト",
+        "お茶・コーヒー"
+      ],
+      "primary_score": 60.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.2,
+        "rating": 7.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 79
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 86.1,
+      "lp_path": "products/gift/proudia-10000030/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/gift/proudia-10000030/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1701600124.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1616225746.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1616225753.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ガトーフェスタハラダ スペシャルセレクションSS1の内容量と詰め合わせ内容",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:20:04+09:00",
+      "updated_at": "2026-12-11T10:20:04+09:00",
+      "last_checked_at": "2026-12-11T10:20:04+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/gift/shiseido-parlour-10000382/",
+        "../../../products/food/suzuyaebisudo-10000572/",
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/henri-charpentier-10002022/"
+      ],
+      "review_changes": 2
+    },
+    "kabayakihonpo:10000149": {
+      "item_code": "kabayakihonpo:10000149",
+      "item_name": "＼赤字覚悟 楽天スーパーSALE半額！／国産カット蒲焼 70g　5枚　2人前うなぎ 蒲焼 鰻 ウナギ 蒲焼 父の日 母の日 お中元 敬老の日 お歳暮 国産 国内産 ギフト グルメ 土用の丑 冷凍食品 送料無料",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tqfwo.bd4ch77b.g00tqfwo.bd4ci6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkabayakihonpo%2Fck-72%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 84.9",
+      "primary_score": 60.9,
+      "created_at": "2026-12-11T10:20:05+09:00",
+      "updated_at": "2026-12-11T10:20:05+09:00"
+    },
+    "kurashikenkou:10232238": {
+      "item_code": "kurashikenkou:10232238",
+      "item_name": "【新米！】【令和8年産100％使用】 白米 無洗米 和の輝き ブレンド米 10kg 5kg×2袋 15kg 5kg×3袋 密封新鮮パック 脱酸素剤入り 米 お米 低温製法米 アイリスオーヤマ",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.bd4ch9dd.g00qhoao.bd4cie60/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F1928032%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "同じ種類（米）のページが既に8本ある",
+      "primary_score": 62.8,
+      "created_at": "2026-12-11T10:21:13+09:00",
+      "updated_at": "2026-12-11T10:21:13+09:00"
+    },
+    "my-nature:10000022": {
+      "item_code": "my-nature:10000022",
+      "item_name": "【公式】白髪染め カラートリートメント マイナチュレ公式 ダメージケア オールインワン ヘアカラー ブラウン トリートメント 女性用 レディース ヘアケア ヘアカラートリートメント 母の日 白髪 髪染め",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sy3vo.bd4chc26.g00sy3vo.bd4cia90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmy-nature%2Fcolortreatment%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 82.6",
+      "primary_score": 58.6,
+      "created_at": "2026-12-11T10:21:37+09:00",
+      "updated_at": "2026-12-11T10:21:37+09:00"
+    },
+    "vertrich-cosmetics:10000003": {
+      "item_code": "vertrich-cosmetics:10000003",
+      "item_name": "【84％OFF】【12月9日(水)00:00～23:59】＼おひとり様3本まで／送料無料！【エンジェルスキンセラム 】 20g ベルリッチ化粧品 エイジングケア 美容液 EGF グロースファクター フラーレン レスベラトロール プラチナナノコロイド ペプチド",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u0fio.bd4ch2ad.g00u0fio.bd4ci44f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvertrich-cosmetics%2F0171%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "同じ種類（美容液）のページが既に11本ある",
+      "primary_score": 60.6,
+      "created_at": "2026-12-11T10:22:14+09:00",
+      "updated_at": "2026-12-11T10:22:14+09:00"
+    },
+    "tsurunishi:10001031": {
+      "item_code": "tsurunishi:10001031",
+      "slug": "tsurunishi-10001031",
+      "item_name": "【期間限定】半額クーポン有！12/10 00:00 ~12/11 09:59まで！【公式】オルナオーガニック スカルプ シャンプー トリートメント シャンプー 詰め替え トリートメント 詰め替え セットボトル2本(各500ml)+詰め替え2個(各400ml) 4点セット",
+      "display_name": "オルナオーガニック スカルプ シャンプー トリートメント 4点",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t45po.bd4chc0e.g00t45po.bd4cie62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2Fmanual-shamtreat4set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsurunishi%2Fi%2F10001031%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t45po.bd4chc0e.g00t45po.bd4cie62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2Fmanual-shamtreat4set%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "haircare",
+      "category_label": "ヘアケア",
+      "keyword": "",
+      "product_type": "スカルプシャンプー・トリートメントセット",
+      "keywords": [
+        "オルナオーガニック",
+        "スカルプシャンプー",
+        "スカルプトリートメント",
+        "ノンシリコン",
+        "詰め替えセット",
+        "頭皮ケア"
+      ],
+      "related_needs": [
+        "ヘアオイル",
+        "スカルプブラシ",
+        "育毛ローション・頭皮用美容液"
+      ],
+      "primary_score": 60.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.6,
+        "rating": 9.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 5.4,
+        "trend_bonus": 4.0,
+        "rank": 39
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.2,
+      "lp_path": "products/haircare/tsurunishi-10001031/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/haircare/tsurunishi-10001031/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/salesamune/event/20261204ss/scalp-4-50.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tsurunishi/cabinet/allna/905b073w1637l/905b073w1637l_20.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "オルナオーガニック スカルプシャンプー＆トリートメント4点セットの内容と特徴",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:24:47+09:00",
+      "updated_at": "2026-12-11T10:24:47+09:00",
+      "last_checked_at": "2026-12-11T10:24:47+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/haircare/etvos-10000722/",
+        "../../../products/haircare/mtgec-beauty-10002313/",
+        "../../../products/haircare/s-heart-s-10000001/",
+        "../../../products/haircare/suisosum-shop-10000247/"
+      ],
+      "review_changes": 5
+    },
+    "tarunoaji:10000719": {
+      "item_code": "tarunoaji:10000719",
+      "item_name": "＼31％オフ！／2,280円→1,573円 米ぬか パウダー 国産『食べる米ぬか 革命 3袋』 無添加 米ぬか90％以上配合 きなこ入 焙煎 煎り糠 【送料無料】 糖質制限 ビタミンB ビタミンE GABA ダイエット食品 食物繊維 腸活 便秘 こめぬか 健康",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rk7co.bd4ch3c4.g00rk7co.bd4ci98b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftarunoaji%2Ftaberukomenuka-3%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 82.2",
+      "primary_score": 59.2,
+      "created_at": "2026-12-11T10:24:49+09:00",
+      "updated_at": "2026-12-11T10:24:49+09:00"
+    },
+    "iernas:10000020": {
+      "item_code": "iernas:10000020",
+      "item_name": "【スーパーSALE★最安値に挑戦！】かに 蟹 カニ ポーション ズワイガニ 生蟹 生食用 カニ 生食 かにしゃぶ 冷凍 カニしゃぶ むき身 刺身OK 生食用 カット済み かに鍋 蟹鍋 ズワイガニポーション 冷凍 選べるサイズ 棒肉 脚 生かに ズワイ蟹 かに脚肉 ずわいがに",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uii6o.bd4ch36c.g00uii6o.bd4cib94/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiernas%2Fcompass1699318263%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 83.7",
+      "primary_score": 58.7,
+      "created_at": "2026-12-11T10:25:22+09:00",
+      "updated_at": "2026-12-11T10:25:22+09:00"
+    },
+    "dalba:10000426": {
+      "item_code": "dalba:10000426",
+      "item_name": "【11日09:59まで★20％OFF！★】【【d'Alba ( ダルバ ) 公式 】【 リップ ボリューマイザー 4色 】 プランピング リップグロス グロウ ムード ボリューマイザー プレミアム ゴールド チップ 唇 ケア 透明感 保湿 角質ケア うるツヤ ぷっくり 光沢",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ttxfo.bd4ch90c.g00ttxfo.bd4ci31e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdalba%2Fdalba_lipplumper%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 82.6",
+      "primary_score": 58.6,
+      "created_at": "2026-12-11T10:26:12+09:00",
+      "updated_at": "2026-12-11T10:26:12+09:00"
+    },
+    "chibo-netshop:10000055": {
+      "item_code": "chibo-netshop:10000055",
+      "item_name": "24時間掲載枠　50%OFF【楽天スーパーSALE】★フローズンオブフューチャー2025★～ヘルス＆ウェルネス部門グランプリ～本場大阪の味 国産米粉のお好み焼　10枚入り 【 送料無料 】",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00twbbo.bd4ch580.g00twbbo.bd4cif15/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchibo-netshop%2F2051%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 82.4",
+      "primary_score": 58.4,
+      "created_at": "2026-12-11T10:26:36+09:00",
+      "updated_at": "2026-12-11T10:26:36+09:00"
+    },
+    "torriden-official:10000008": {
+      "item_code": "torriden-official:10000008",
+      "item_name": "★9日限定イベント1000円～！★【日本公式販売店】 Torriden トリデン ダイブイン セラム 50ml 送料無料 美容液 保湿 ヒアルロン酸 水分セラム 敏感肌 乾燥肌 高保湿 うるおい補給 インナードライ 低刺激 韓国コスメ スキンケア",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u61lo.bd4chf24.g00u61lo.bd4cia83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftorriden-official%2F10000002%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "同じ種類（美容液）のページが既に11本ある",
+      "primary_score": 55.5,
+      "created_at": "2026-12-11T10:27:28+09:00",
+      "updated_at": "2026-12-11T10:27:28+09:00"
+    },
+    "masuyone:10001147": {
+      "item_code": "masuyone:10001147",
+      "item_name": "【12/10～お届け】＼9日24時間半額SALE★5,960円！さらにエントリーでP10倍／高級ブラックタイガー使用！特大むきえび 2kg/90尾〜110尾前後[1kg(解凍後800g)×2袋](背ワタなし/ブランチング済)【エビ/海老/ムキエビ/剥きえび/剥きエビ/エビチリ/エビマヨ】楽天スーパーSALE",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pmn5o.bd4ch932.g00pmn5o.bd4ci5fa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasuyone%2Fy-muki-2kebia%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 83.5",
+      "primary_score": 56.5,
+      "created_at": "2026-12-11T10:27:52+09:00",
+      "updated_at": "2026-12-11T10:27:52+09:00"
+    },
+    "neutral-store:10005699": {
+      "item_code": "neutral-store:10005699",
+      "item_name": "【スーパーSALE限定半額以下1,566円】前開きブラジャー ノンワイヤー フロントホック ブラ ナイトブラ 補正下着 ブラジャー 大きいサイズ 30代 40代 50代 下着 インナー 女性 快適 前開き ブラジャー フロントホック",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rw0uo.bd4ch6e4.g00rw0uo.bd4cie16/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fneutral-store%2Fc-bura-042%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "other",
+      "status": "excluded",
+      "reason": "最終スコア不足 81.3",
+      "primary_score": 56.3,
+      "created_at": "2026-12-11T10:28:31+09:00",
+      "updated_at": "2026-12-11T10:28:31+09:00"
+    },
+    "841t:10000361": {
+      "item_code": "841t:10000361",
+      "slug": "841t-10000361",
+      "item_name": "5本指靴下 インナーソックス シルク 3足セット 5本指 レディース メンズ キッズ 夏用 絹 靴下 冷えとり フットカバー 重ね履き 足の臭い ムレ防止 角質ケア ゆったり 速乾 消臭 薄手 涼しい 春夏秋冬 オールシーズン 日本製 841 [I:9/20]",
+      "display_name": "5本指靴下 インナーソックス シルク 3足セット 5本指 レディース メンズ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qf7mo.bd4che4c.g00qf7mo.bd4cia17/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F841t%2Fm10_03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F841t%2Fi%2F10000361%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qf7mo.bd4che4c.g00qf7mo.bd4cia17/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F841t%2Fm10_03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F841t%2Fi%2F10000361%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "living",
+      "category_label": "生活雑貨・日用品",
+      "keyword": "消臭",
+      "product_type": "5本指靴下",
+      "keywords": [
+        "5本指靴下",
+        "インナーソックス",
+        "シルク",
+        "冷えとり",
+        "足の臭い",
+        "ムレ防止"
+      ],
+      "related_needs": [
+        "綿ソックス",
+        "フットカバー",
+        "角質ケアクリーム",
+        "消臭スプレー"
+      ],
+      "primary_score": 66.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.3,
+        "rating": 9.1,
+        "price": 10,
+        "images": 10,
+        "specificity": 10
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 93.4,
+      "lp_path": "products/living/841t-10000361/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/living/841t-10000361/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/841t/cabinet/s11/title_sub.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/841t/cabinet/s11/title_02_23.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/841t/cabinet/s11/review_03.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "シルク5本指インナーソックスの仕様と重ね履き方法を確認する",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:31:51+09:00",
+      "updated_at": "2026-12-11T10:31:51+09:00",
+      "last_checked_at": "2026-12-11T10:31:51+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/living/ienolabo-10001084/",
+        "../../../products/living/twinklegoods-10000055/",
+        "../../../products/living/yamayuu-10014301/",
+        "../../../products/living/richcandle-10004558/"
+      ],
+      "review_changes": 3
+    },
+    "auc-babyjacksons:10001560": {
+      "item_code": "auc-babyjacksons:10001560",
+      "item_name": "抱っこ紐 よだれカバー よだれパッド リバーシブル 日本製 ランキング1位 厚みが違う 今治タオル 抱っこひも エルゴなどの抱っこひもに ベルトカバー サッキングパッド 生地厚 ショルダーベルト 藤高タオル エルゴベビー ergobaby などの抱っこ紐に ベビーカー",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qnmmo.bd4ch922.g00qnmmo.bd4ci53a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-babyjacksons%2Fbabycarry%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-babyjacksons%2Fi%2F10001560%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "baby",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 65.8,
+      "created_at": "2026-12-11T10:31:52+09:00",
+      "updated_at": "2026-12-11T10:31:52+09:00"
+    },
+    "seriola:10000001": {
+      "item_code": "seriola:10000001",
+      "item_name": "HUGMIN 抱き枕 妊婦 ミディアム ハグミン U字型 枕 快眠枕 高さ調整可能【高級ベロア・冷感・コットン選べる生地】マタニティ 腰痛 寝返り 横向き寝 授乳 クッション プレゼント 化粧箱 ロング ビッグ ボディーピロー 安眠グッズ",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u8ado.bd4chd9f.g00u8ado.bd4ci005/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fseriola%2Fhugmin-medium%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseriola%2Fi%2F10000001%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "interior",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 66.6,
+      "created_at": "2026-12-11T10:32:43+09:00",
+      "updated_at": "2026-12-11T10:32:43+09:00"
+    },
+    "importshopaqua:10008852": {
+      "item_code": "importshopaqua:10008852",
+      "item_name": "ライクイット【選べる特典】ゴミ箱 ふた付き シールズ 25 密閉ダストボックス LBD-02 おむつごみ箱 サニタリーボックス トラッシュボックス 蓋付き 蓋つき 消臭 スリム おしゃれ リビング ふた付き 分別 横型 北欧 like-it Seals",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.bd4chba4.g00pz5qo.bd4ci1b2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Fseals2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10008852%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "living",
+      "status": "excluded",
+      "reason": "LPに使える画像が1枚（2枚以上の商品だけ作る）",
+      "primary_score": 66.4,
+      "created_at": "2026-12-11T10:33:09+09:00",
+      "updated_at": "2026-12-11T10:33:09+09:00"
+    },
+    "hugoo-hipseat:10000009": {
+      "item_code": "hugoo-hipseat:10000009",
+      "slug": "hugoo-hipseat-10000009",
+      "item_name": "【スーパーSALE限定 1,000円OFFクーポン】 楽天1位 レビュー3,100件以上 ヒップシート ショルダーバッグ 抱っこ紐 抱っこバッグ ハグー Hugoo 公式 2WAY スリング セカンド抱っこ紐 ウエストポーチ 肩掛け ベビー キッズ 子供 軽量 コンパクト おしゃれ 人気 男女兼用",
+      "display_name": "Hugoo ヒップシート ショルダーバッグ 2WAY",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyro.bd4ch2bd.g00ugyro.bd4cif3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhugoo-hipseat%2Fhugoo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhugoo-hipseat%2Fi%2F10000009%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyro.bd4ch2bd.g00ugyro.bd4cif3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhugoo-hipseat%2Fhugoo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhugoo-hipseat%2Fi%2F10000009%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "baby",
+      "category_label": "育児・ベビー用品",
+      "keyword": "抱っこ紐",
+      "product_type": "ヒップシート付きショルダーバッグ",
+      "keywords": [
+        "Hugoo",
+        "ヒップシート",
+        "ショルダーバッグ",
+        "抱っこ紐",
+        "セカンド抱っこ紐",
+        "コーデュラナイロン"
+      ],
+      "related_needs": [
+        "抱っこ紐用防寒ケープ",
+        "ベビーカー用バッグ",
+        "マグケース",
+        "マザーズリュック"
+      ],
+      "primary_score": 65.8,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.2,
+        "rating": 8.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 10
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 91.8,
+      "lp_path": "products/baby/hugoo-hipseat-10000009/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/baby/hugoo-hipseat-10000009/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/hugoo-hipseat/cabinet/13627716/imgrc0120127932.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/hugoo-hipseat/cabinet/13627716/imgrc0123907779.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "Hugoo ヒップシート ショルダーバッグのサイズ・仕様と注意点",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:35:05+09:00",
+      "updated_at": "2026-12-11T10:35:05+09:00",
+      "last_checked_at": "2026-12-11T10:35:05+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/baby/auc-babyjacksons-10002786/",
+        "../../../products/baby/auc-risecreation-10005177/",
+        "../../../products/baby/realize-store2020-10000009/",
+        "../../../products/baby/luckybabygoods-10000606/"
+      ],
+      "review_changes": 2
+    },
+    "neore:10036599": {
+      "item_code": "neore:10036599",
+      "slug": "neore-10036599",
+      "item_name": "【最大10%OFFクーポン配布中】ラグ ラグマット 洗える 130 190 240 厚手 10mm 2層ウレタン 快適 ラグマット カーペット じゅうたん リビングマット 高反発 北欧 グレー 滑り止め おしゃれ 韓国インテリア 北欧 冷房対策 夏 neore / 新EXマイクロ2層ウレタンラグ MS-305",
+      "display_name": "新EXマイクロ2層ウレタンラグ MS-305",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00px41o.bd4chc46.g00px41o.bd4cib29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fneore%2Fmicrofiber140200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fneore%2Fi%2F10036599%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00px41o.bd4chc46.g00px41o.bd4cib29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fneore%2Fmicrofiber140200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fneore%2Fi%2F10036599%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
+      "category": "interior",
+      "category_label": "収納・インテリア",
+      "keyword": "クッション",
+      "product_type": "ラグマット",
+      "keywords": [
+        "ラグ",
+        "ラグマット",
+        "洗える",
+        "マイクロファイバー",
+        "滑り止め",
+        "床暖房対応"
+      ],
+      "related_needs": [
+        "滑り止めシート",
+        "ラグ用下敷き",
+        "カーペットクリーナー",
+        "ホットカーペット"
+      ],
+      "primary_score": 66.5,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 13.0,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 90.5,
+      "lp_path": "products/interior/neore-10036599/index.html",
+      "lp_url": "https://nao-web-lab.github.io/nao-ai-blog/products/interior/neore-10036599/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/neore/cabinet/ts2/microfiber140200s.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/neore/cabinet/ts2/24ms305-02.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "新EXマイクロ2層ウレタンラグ MS-305のサイズ・洗い方・注意点",
+      "name_polished": "new",
+      "status": "published",
+      "created_at": "2026-12-11T10:36:23+09:00",
+      "updated_at": "2026-12-11T10:36:23+09:00",
+      "last_checked_at": "2026-12-11T10:36:23+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/interior/t-interior-10000338/",
+        "../../../products/interior/tansu-10044019/",
+        "../../../products/interior/auc-kaei-trading-10000243/",
+        "../../../products/interior/futon-colors-10000194/"
+      ],
+      "review_changes": 2
     }
   },
   "state": {
-    "next_category": 8,
+    "next_category": 11,
     "next_ranking_source": 3,
     "gemini_calls": {
-      "2026-12-04": 58,
       "2026-12-05": 44,
       "2026-12-06": 46,
       "2026-12-07": 41,
       "2026-12-08": 51,
       "2026-12-09": 32,
-      "2026-12-10": 53
+      "2026-12-10": 53,
+      "2026-12-11": 50
     }
   }
 }
