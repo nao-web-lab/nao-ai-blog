@@ -7,9 +7,9 @@
     "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r6h3o.bd4chedd.g00r6h3o.bd4cicba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2Fdf1013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10010268%2F&rafcid=wsc_i_ra_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
     "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r6h3o.bd4chedd.g00r6h3o.bd4cicba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2Fdf1013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2Fi%2F10010268%2F&rafcid=wsc_i_is_43111b7d-4df1-43e7-a3a6-8a1d089804bf",
     "shop_name": "歯科医院専売品のデンタルフィット",
-    "price": 1380,
-    "review_count": 1819,
-    "review_average": 4.59,
+    "price": 2760,
+    "review_count": 1854,
+    "review_average": 4.6,
     "tax_flag": 0,
     "postage_flag": 1,
     "category": "living",
@@ -43,7 +43,7 @@
         "value": "日本製"
       }
     ],
-    "fetched_at": "2026-12-02T10:02:10+09:00"
+    "fetched_at": "2026-12-30T10:01:45+09:00"
   },
   "content": {
     "title": "Ci700歯ブラシ20本セットの仕様と特徴を整理",
@@ -173,15 +173,8 @@
   },
   "image_plan": [
     {
-      "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1105_100b/df1013_sam2_rt.jpg?_ex=128x128",
-      "role": "main",
-      "alt": "歯科専売 歯ブラシ Ci700シリーズ 20本セットの全体像",
-      "caption": "超先細毛とラウンド毛のセット歯ブラシ20本",
-      "seen_by_ai": true
-    },
-    {
       "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/shohin/11391779/df8259_naiyou_ph.jpg?_ex=128x128",
-      "role": "detail",
+      "role": "main",
       "alt": "歯ブラシの毛のかたさの組み合わせセット案内",
       "caption": "ふつうセット、やややわらかめセット、やわらかめセット、こだわりセットの案内",
       "seen_by_ai": true
